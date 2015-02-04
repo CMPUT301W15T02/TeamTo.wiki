@@ -1,7 +1,7 @@
 #Project Problem Description
 **Warning: This is subject to change!**
 
-You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the following goals. Your design must be flexible enough to allow developers to extend or migrate i.
+You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the following goals. Your design must be flexible enough to allow developers to extend or migrate it.
 
 #User's Problem Description
 
