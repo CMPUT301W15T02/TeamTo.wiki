@@ -1,3 +1,117 @@
+| **Use Case ID:** | UC 1.0 |
+| --- | --- |
+| **Use Case Name:** | Add claim |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant adds new claim |
+| **Trigger:** | Claimant clicks the Add Claim button in the action bar |
+| **Preconditions:** | Claimant knows their name, starting date of travel, ending date of travel, destination of travel and associated reason for travel |
+| **Postconditions:** | On success, new claim has been created with all of the required information and is listed in the claims list |
+| **Normal Flow:** | 
+1. Claimant clicks "Add claim" button in action bar&nbsp;
+2. System prompts claimant to enter the required information&nbsp;
+3. System validates that the necessary information has been entered&nbsp;
+4. Claimant presses save and is taken to an overview of the claim&nbsp;
+ |  
+**Alternative Flows:**  
+2a.  
+    1. Claimant presses back before entering anything &nbsp;&nbsp;
+    2. System does not save claim and returns claimant to previous screen&nbsp;  
+4a. In step 4 of the normal flow if the claimant presses back 
+        1. System saves the claim&nbsp;
+        2. System returns to previous screen with new claim listed&nbsp;
+ |
+
+
+| **Use Case ID:** | UC 1.1 |
+| --- | --- |
+| **Use Case Name:** | Remove claim |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant deletes a current claim |
+| **Trigger:** | Claimant long clicks a claim in the list |
+| **Preconditions:** | Claimant knows the claim that they wish to delete and there is at least one claim listed |
+| **Postconditions:** | On success, the claim that was long pressed is removed |
+| **Normal Flow:** | 
+1. Claimant long clicks a claim in the list&nbsp;
+2. System prompts claimant if they wish to delete, edit or cancel&nbsp;
+3. Claimant selects delete&nbsp;
+4. System deletes claim and removes it from list&nbsp;
+ |
+| **Alternative Flows:** | 3a.
+1. Claimant selects cancel&nbsp;
+2. System does not delete the claim&nbsp;
+ |
+
+
+
+| **Use Case ID:** | UC 1.2 |
+| --- | --- |
+| **Use Case Name:** | Edit claim |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant edits an existing claim |
+| **Trigger:** | Claimant long clicks a claim in the list |
+| **Preconditions:** | Claimant knows the claim they want to edit and the fields they will change |
+| **Postconditions:** | On success, existing claim is edited to reflect the new information that the user has entered |
+| **Normal Flow:** | 
+1. Claimant long clicks a claim in the list&nbsp;
+2. System prompts claimant to edit, delete, or cancel&nbsp;
+3. Claimant selects edit&nbsp;
+4. System shows edit screen&nbsp;
+5. Claimant edits the fields that need updating&nbsp;
+6. Claimant hits save in the action bar&nbsp;
+7. System shows overview screen of the claim&nbsp;
+ |
+| **Alternative Flows:** | 2a.
+1. Claimant hits cancel&nbsp;
+2. System does not do anything&nbsp;
+5a. In step 5 of the normal flow if the Claimant hits back before changing anything
+1. System does not save edits&nbsp;
+2. System returns to previous screen with claim unchanged&nbsp;
+6a. In step 6 of the normal flow if the Claimant hits back after changing things
+1. System does save edits&nbsp;
+2. System returns to previous screen with claim changed&nbsp;
+ |
+| **Exceptions:** | N/A |
+| **Includes:** | N/A |
+| **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a |
+
+
+| **Use Case ID:** | UC 2.0 |
+| --- | --- |
+| **Use Case Name:** | Add expense |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant adds new expense to claim |
+| **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen |
+| **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows the info about the expense that they wish to add. |
+| **Postconditions:** | On success, new expense is added to a claim |
+| **Normal Flow:** | 
+1. Claimant clicks "Add expense" button in action bar&nbsp;
+2. System prompts claimant to enter the required information&nbsp;
+3. System validates that the necessary information has been entered&nbsp;
+4. Claimant presses save and is taken to an overview of the claim&nbsp;
+ |
+| **Alternative Flows:** | 2a.
+1. Claimant presses back before entering anything &nbsp;&nbsp;
+2. System does not save expense and returns to claim overview&nbsp;
+4a. In step 4 of the normal flow if the claimant presses back 
+1. System saves the expense&nbsp;
+2. System returns to previous screen with new expense added&nbsp;
+ |
+| **Exceptions:** | N/A |
+| **Includes:** | N/A |
+| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
+
+
+
+
+
 
 
 | **Use Case ID:** | UC 7.0 |
