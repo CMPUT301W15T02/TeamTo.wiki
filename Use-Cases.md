@@ -1,8 +1,6 @@
 | **Use Case ID:** | UC 1.0 |
 | --- | --- |
 | **Use Case Name:** | Add claim |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant adds new claim |
 | **Trigger:** | Claimant clicks the Add Claim button in the action bar |
@@ -27,8 +25,6 @@
 | **Use Case ID:** | UC 1.1 |
 | --- | --- |
 | **Use Case Name:** | Remove claim |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant deletes a current claim |
 | **Trigger:** | Claimant long clicks a claim in the list |
@@ -50,8 +46,6 @@
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
 | **Use Case Name:** | Edit claim |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant edits an existing claim |
 | **Trigger:** | Claimant long clicks a claim in the list |
@@ -84,8 +78,6 @@
 | **Use Case ID:** | UC 2.0 |
 | --- | --- |
 | **Use Case Name:** | Add expense |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant adds new expense to claim |
 | **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen |
@@ -113,8 +105,6 @@
 | **Use Case ID:** | UC 2.1 |
 | --- | --- |
 | **Use Case Name:** | Remove expense |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant removes expense |
 | **Trigger:** | Claimant long clicks on expense in list |
@@ -139,8 +129,6 @@
 | **Use Case ID:** | UC 2.2 |
 | --- | --- |
 | **Use Case Name:** | Edit expense |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant adds edits expense |
 | **Trigger:** | Claimant clicks on the expense in the list |
@@ -163,8 +151,6 @@
 | **Use Case ID:** | UC 3.0 |
 | --- | --- |
 | **Use Case Name:** | Rename tags |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant edit existing tags |
 | **Trigger:** | Claimant clicks the edit/delete tags button in the settings menu |
@@ -181,8 +167,6 @@
 | **Use Case ID:** | UC 3.1 |
 | --- | --- |
 | **Use Case Name:** | Remove tags |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant deletes existing tags |
 | **Trigger:** | Claimant clicks the edit/delete claims button in the settings menu |
@@ -212,8 +196,6 @@
 | **Use Case ID:** | UC 3.2 |
 | --- | --- |
 | **Use Case Name:** | Create tags |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant creates new tags |
 | **Trigger:** | Claimant clicks the edit/delete claims button in the settings menu |
@@ -243,8 +225,6 @@
 | **Use Case ID:** | UC 3.3 |
 | --- | --- |
 | **Use Case Name:** | Quick add tag |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant creates a new tag |
 | **Trigger:** | Claimant clicks on the tags in the edit/create claim view |
@@ -272,8 +252,6 @@
 | **Use Case ID:** | UC 6.0 |
 | --- | --- |
 | **Use Case Name:** | Attach photo receipt |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 9, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Photo of receipt attached to an expense |
 | **Trigger:** | Claimant clicks the photo icon in expense view |
@@ -306,8 +284,6 @@
 | **Use Case ID:** | UC 6.1 |
 | --- | --- |
 | **Use Case Name:** | View photo receipt |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 9, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant views the photo receipt |
 | **Trigger:** | Claimant clicks the photo icon in expense view |
@@ -327,8 +303,6 @@
 | **Use Case ID:** | UC 6.2 |
 | --- | --- |
 | **Use Case Name:** | View photo receipt |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 9, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant deletes photo associated with expense |
 | **Trigger:** | Claimant long clicks the photo icon |
@@ -350,8 +324,6 @@
 | **Use Case ID:** | UC 7.0 |
 | --- | --- |
 | **Use Case Name:** | Submit Claim |
-| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
-| **Date Created:** | February 9, 2015 | **Last Revision Date:** | &nbsp; |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant submits existing claim |
 | **Trigger:** | Claimant clicks the submit claim button in settings |
