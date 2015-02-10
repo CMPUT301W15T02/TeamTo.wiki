@@ -160,6 +160,24 @@
 
 
 
+| **Use Case ID:** | UC 3.0 |
+| --- | --- |
+| **Use Case Name:** | Rename tags |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant edit existing tags |
+| **Trigger:** | Claimant clicks the edit/delete tags button in the settings menu |
+| **Preconditions:** | Claimant knows the tags they wish to rename |
+| **Postconditions:** | On success, all claims associated with the given edited tags have been updated to reflect new tag |
+| **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings   
+2. System changes to an edit tag activity  
+3. Claimant clicks on the tag that they wish to edit  
+4. System allows user to make changes to tag5. Claimant clicks back6. System updates tags |
+
+&nbsp;
+
+
 | **Use Case ID:** | UC 3.1 |
 | --- | --- |
 | **Use Case Name:** | Remove tags |
