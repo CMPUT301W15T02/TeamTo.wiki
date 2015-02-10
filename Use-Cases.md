@@ -110,7 +110,222 @@
 
 
 
+| **Use Case ID:** | UC 2.1 |
+| --- | --- |
+| **Use Case Name:** | Remove expense |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant removes expense |
+| **Trigger:** | Claimant long clicks on expense in list |
+| **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change. |
+| **Postconditions:** | On success, expense is removed |
+| **Normal Flow:** | 
+1. Claimant long clicks on the expense in the list&nbsp;
+2. System prompts claimant whether they wish to delete their expense&nbsp;
+3. Claimant selects delete&nbsp;
+4. System deletes the expense and updates the view&nbsp;
+ |
+| **Alternative Flows:** | 3a.
+1. Claimant selects cancel&nbsp;
+2. System does not delete expense&nbsp;
+ |
+| **Exceptions:** | N/A |
+| **Includes:** | N/A |
+| **Notes and Issues:** | &nbsp; |
 
+
+
+| **Use Case ID:** | UC 2.2 |
+| --- | --- |
+| **Use Case Name:** | Edit expense |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant adds edits expense |
+| **Trigger:** | Claimant clicks on the expense in the list |
+| **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change |
+| **Postconditions:** | On success, expense is edited |
+| **Normal Flow:** | 
+1. Claimant clicks on the expense in the list&nbsp;
+2. Claimant presses save and is taken to an overview of the claim&nbsp;
+ |
+| **Alternative Flows:** | 2a.
+1. Claimant presses back before entering anything &nbsp;&nbsp;
+2. System does not edit expense and returns to claim overview&nbsp;
+ |
+| **Exceptions:** | N/A |
+| **Includes:** | N/A |
+| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
+
+
+
+| **Use Case ID:** | UC 3.1 |
+| --- | --- |
+| **Use Case Name:** | Remove tags |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant deletes existing tags |
+| **Trigger:** | Claimant clicks the edit/delete claims button in the settings menu |
+| **Preconditions:** | Claimant knows the tags they wish to remove |
+| **Postconditions:** | On success, all claims associated with the given tags have had the tag removed and the tag is no longer selectable |
+| **Normal Flow:** | 
+1. Claimant clicks edit/delete claims button in settings&nbsp;
+2. System changes to an edit tag activity&nbsp;
+3. Claimant long clicks on tag they wish to delete&nbsp;
+4. System prompts the user to delete or cancel&nbsp;
+5. Claimant clicks delete&nbsp;
+6. System removes tag&nbsp;
+ |
+| **Alternative Flows:** | 2a.
+1. Claimant presses back before entering anything &nbsp;&nbsp;
+2. System simply returns to previous screen&nbsp;
+5a.
+1. Claimant presses back or cancel &nbsp;&nbsp;
+2. System does not delete tag&nbsp;
+ |
+| **Exceptions:** | N/A |
+| **Includes:** | N/A |
+| **Notes and Issues:** | &nbsp; |
+
+
+
+| **Use Case ID:** | UC 3.2 |
+| --- | --- |
+| **Use Case Name:** | Create tags |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant creates new tags |
+| **Trigger:** | Claimant clicks the edit/delete claims button in the settings menu |
+| **Preconditions:** | Claimant knows the tags they wish to add |
+| **Postconditions:** | On success, new tag choices will appear |
+| **Normal Flow:** | 
+1. Claimant clicks edit/delete claims button in settings&nbsp;
+2. System changes to an edit tag activity&nbsp;
+3. Claimant clicks the add tag button&nbsp;
+4. System prompts user to add a tag&nbsp;
+5. Claimant enters the name of the new tag&nbsp;
+6. System adds tag to the list of tags&nbsp;
+ |
+| **Alternative Flows:** | 2a.
+1. Claimant presses back before entering anything &nbsp;&nbsp;
+2. System simply returns to previous screen&nbsp;
+5a.
+1. Claimant presses back before entering anything &nbsp;&nbsp;
+2. System does not save new tag&nbsp;
+ |
+| **Exceptions:** | N/A |
+| **Includes:** | N/A |
+| **Notes and Issues:** | &nbsp; |
+
+
+
+| **Use Case ID:** | UC 3.3 |
+| --- | --- |
+| **Use Case Name:** | Quick add tag |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 8, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant creates a new tag |
+| **Trigger:** | Claimant clicks on the tags in the edit/create claim view |
+| **Preconditions:** | Claimant knows the tags they wish to add |
+| **Postconditions:** | On success, a new tag is created that the claimant can use |
+| **Normal Flow:** | 
+1. Claimant clicks on the edit text box at bottom of dialog&nbsp;
+2. Claimant types in new tag&nbsp;
+3. Claimant presses add button&nbsp;
+4. System adds the tag to the available list&nbsp;
+5. Claimant selects tag&nbsp;
+6. Claimant hits back&nbsp;
+7. System adds tag to claim&nbsp;
+ |
+| **Alternative Flows:** | 2a.
+1. Claimant presses back before entering anything &nbsp;&nbsp;
+2. System simply returns to previous screen&nbsp;
+ |
+| **Exceptions:** | N/A |
+| **Includes:** | UC 1.1 |
+| **Notes and Issues:** | &nbsp; |
+
+
+
+| **Use Case ID:** | UC 6.0 |
+| --- | --- |
+| **Use Case Name:** | Attach photo receipt |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 9, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Photo of receipt attached to an expense |
+| **Trigger:** | Claimant clicks the photo icon in expense view |
+| **Preconditions:** | Claim is editable, claimant has a camera or has the picture in local memory |
+| **Postconditions:** | On success, a photo is attached to the associated expense |
+| **Normal Flow:** | 
+1. Claimant clicks photo icon&nbsp;
+2. System prompts user to take a photo or choose a photo from memory&nbsp;
+3. Claimant clicks on "take photo&nbsp;
+4. System launches camera app&nbsp;
+5. Claimant takes photo&nbsp;
+6. Claimant accepts the photo&nbsp;
+7. System attaches photo to expense and shows a preview on the button&nbsp;
+ |
+| **Alternative Flows:** | 3b. The photo has already been taken
+1. Claimant clicks on choose from memory&nbsp;
+2. System takes user to gallery app&nbsp;
+3. Claimant selects photo from selection&nbsp;
+4. Continue from 6)&nbsp;
+4b. The claimant cancels
+1. Claimant presses back or cancel&nbsp;
+2. System does not update button or attach photo&nbsp;
+ |
+| **Exceptions:** | N/A |
+| **Includes:** | N/A |
+| **Notes and Issues:** | &nbsp; |
+
+
+
+| **Use Case ID:** | UC 6.1 |
+| --- | --- |
+| **Use Case Name:** | View photo receipt |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 9, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant views the photo receipt |
+| **Trigger:** | Claimant clicks the photo icon in expense view |
+| **Preconditions:** | Claimant has attached a picture to the expense |
+| **Postconditions:** | N/A |
+| **Normal Flow:** | 
+1. Claimant clicks photo icon&nbsp;
+2. System presents view of the attached photo&nbsp;
+ |
+| **Alternative Flows:** | N/A |
+| **Exceptions:** | N/A |
+| **Includes:** | N/A |
+| **Notes and Issues:** | &nbsp; |
+
+
+
+| **Use Case ID:** | UC 6.2 |
+| --- | --- |
+| **Use Case Name:** | View photo receipt |
+| **Created By:** | Kyle Carlstrom | **Last Updated By:** | &nbsp; |
+| **Date Created:** | February 9, 2015 | **Last Revision Date:** | &nbsp; |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant deletes photo associated with expense |
+| **Trigger:** | Claimant long clicks the photo icon |
+| **Preconditions:** | Claimant has attached a picture to the expense |
+| **Postconditions:** | N/A |
+| **Normal Flow:** | 
+1. Claimant long clicks photo icon&nbsp;
+2. System prompts user to confirm deletion of photo&nbsp;
+3. Claimant selects delete&nbsp;
+4. System deletes photo&nbsp;
+ |
+| **Alternative Flows:** | N/A |
+| **Exceptions:** | N/A |
+| **Includes:** | N/A |
+| **Notes and Issues:** | &nbsp; |
 
 
 
