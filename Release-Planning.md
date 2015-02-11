@@ -11,3 +11,13 @@
 * UC 2.2 Edit Expense
 * UC 7.0 Submit Claim
 
+#Part 5
+
+* UC 3.0 Rename Tags
+* UC 3.1 Remove Tags
+* UC 3.2 Create Tags
+* UC 3.3 Quick Add Tag
+* UC 6.0 Attach photo receipt
+* UC 6.1 View photo receipt
+* UC 6.2 Delete photo receipt
+
