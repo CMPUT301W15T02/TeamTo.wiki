@@ -204,8 +204,7 @@
 | **Trigger:** | Claimant clicks the photo icon in expense view |
 | **Preconditions:** | Claim is editable, claimant has a camera or has the picture in local memory |
 | **Postconditions:** | On success, a photo is attached to the associated expense |
-| **Normal Flow:** | 
-1. Claimant clicks photo icon&nbsp;<br>2. System prompts user to take a photo or choose a photo from memory&nbsp<br>3. Claimant clicks on "take photo&nbsp;<br>4. System launches camera app&nbsp;<br>5. Claimant takes photo&nbsp;<br>6. Claimant accepts the photo&nbsp;<br>7. System attaches photo to expense and shows a preview on the button&nbsp;
+| **Normal Flow:** | 1. Claimant clicks photo icon&nbsp;<br>2. System prompts user to take a photo or choose a photo from memory&nbsp<br>3. Claimant clicks on "take photo&nbsp;<br>4. System launches camera app&nbsp;<br>5. Claimant takes photo&nbsp;<br>6. Claimant accepts the photo&nbsp;<br>7. System attaches photo to expense and shows a preview on the button&nbsp;
  |
 | **Alternative Flows:** | 3b. The photo has already been taken
 1. Claimant clicks on choose from memory&nbsp;
@@ -247,8 +246,7 @@
 | **Trigger:** | Claimant long clicks the photo icon |
 | **Preconditions:** | Claimant has attached a picture to the expense |
 | **Postconditions:** | N/A |
-| **Normal Flow:** | 
-1. Claimant long clicks photo icon&nbsp;<br>2. System prompts user to confirm deletion of photo&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes photo&nbsp;
+| **Normal Flow:** | 1. Claimant long clicks photo icon&nbsp;<br>2. System prompts user to confirm deletion of photo&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes photo&nbsp;
 |
 | **Alternative Flows:** | N/A |
 | **Exceptions:** | N/A |
