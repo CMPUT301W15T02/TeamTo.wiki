@@ -97,6 +97,16 @@
 | **Includes:** | UC 1.1 |
 | **Notes and Issues:** | &nbsp; |
 
+| **Use Case ID:** | UC 3.4 |
+| --- | --- |
+| **Use Case Name:** | Filter claims by tags |
+| **Actors:** | Claimant |
+| **Goal:** | Claimant filters claims |
+| **Trigger:** | Claimant clicks the filter button in the action bar |
+| **Preconditions:** | There is at least one claim, there are tags attached to the claims |
+| **Postconditions:** | On success, list of claims is filtered by the user selected tags |
+| **Normal Flow:** | 1. Claimant clicks "Filter claim" button in action bar&nbsp; <br> 2. System prompts claimant to select the tags to filter by&nbsp; <br> 3. System removes claims from view that do not have the necessary tags&nbsp; 
+
 | **Use Case ID:** | UC 4.0 |
 | --- | --- |
 | **Use Case Name:** | Add expense |
