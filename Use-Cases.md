@@ -10,7 +10,8 @@
 1. Claimant clicks "Add claim" button in action bar&nbsp;
 2. System prompts claimant to enter the required information&nbsp;     
 3. System validates that the necessary information has been entered&nbsp;     
-4. Claimant presses save and is taken to an overview of the claim&nbsp;|  
+4. Claimant presses save and is taken to an overview of the claim&nbsp;
+|  
 **Alternative Flows:**  
 2a.  
     1. Claimant presses back before entering anything &nbsp;&nbsp;
