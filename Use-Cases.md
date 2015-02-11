@@ -7,15 +7,14 @@
 | **Preconditions:** | Claimant knows their name, starting date of travel, ending date of travel, destination of travel and associated reason for travel |
 | **Postconditions:** | On success, new claim has been created with all of the required information and is listed in the claims list |
 | **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save and is taken to an overview of the claim&nbsp;
-|  
-**Alternative Flows:**  
+|**Alternative Flows:**| 
 2a.  
     1. Claimant presses back before entering anything &nbsp;&nbsp;
     2. System does not save claim and returns claimant to previous screen&nbsp;  
 4a. In step 4 of the normal flow if the claimant presses back 
         1. System saves the claim&nbsp;
         2. System returns to previous screen with new claim listed&nbsp;
- |
+|
 
 
 | **Use Case ID:** | UC 1.1 |
@@ -26,12 +25,7 @@
 | **Trigger:** | Claimant long clicks a claim in the list |
 | **Preconditions:** | Claimant knows the claim that they wish to delete and there is at least one claim listed |
 | **Postconditions:** | On success, the claim that was long pressed is removed |
-| **Normal Flow:** | 
-1. Claimant long clicks a claim in the list&nbsp;
-2. System prompts claimant if they wish to delete, edit or cancel&nbsp;
-3. Claimant selects delete&nbsp;
-4. System deletes claim and removes it from list&nbsp;
- |
+| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp; <br>2. System prompts claimant if they wish to delete, edit or cancel&nbsp; <br>3. Claimant selects delete&nbsp;<br>4. System deletes claim and removes it from list&nbsp;|
 | **Alternative Flows:** | 3a.
 1. Claimant selects cancel&nbsp;
 2. System does not delete the claim&nbsp;
@@ -48,14 +42,7 @@
 | **Preconditions:** | Claimant knows the claim they want to edit and the fields they will change |
 | **Postconditions:** | On success, existing claim is edited to reflect the new information that the user has entered |
 | **Normal Flow:** | 
-1. Claimant long clicks a claim in the list&nbsp;
-2. System prompts claimant to edit, delete, or cancel&nbsp;
-3. Claimant selects edit&nbsp;
-4. System shows edit screen&nbsp;
-5. Claimant edits the fields that need updating&nbsp;
-6. Claimant hits save in the action bar&nbsp;
-7. System shows overview screen of the claim&nbsp;
- |
+1. Claimant long clicks a claim in the list&nbsp;<br>2. System prompts claimant to edit, delete, or cancel&nbsp<br>3. Claimant selects edit&nbsp;<br>4. System shows edit screen&nbsp;<br>5. Claimant edits the fields that need updating&nbsp;<br>6. Claimant hits save in the action bar&nbsp;<br>7. System shows overview screen of the claim&nbsp;|
 | **Alternative Flows:** | 2a.
 1. Claimant hits cancel&nbsp;
 2. System does not do anything&nbsp;
@@ -80,11 +67,7 @@
 | **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows the info about the expense that they wish to add. |
 | **Postconditions:** | On success, new expense is added to a claim |
 | **Normal Flow:** | 
-1. Claimant clicks "Add expense" button in action bar&nbsp;
-2. System prompts claimant to enter the required information&nbsp;
-3. System validates that the necessary information has been entered&nbsp;
-4. Claimant presses save and is taken to an overview of the claim&nbsp;
- |
+1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter the required information&nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;|
 | **Alternative Flows:** | 2a.
 1. Claimant presses back before entering anything &nbsp;&nbsp;
 2. System does not save expense and returns to claim overview&nbsp;
@@ -107,11 +90,7 @@
 | **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change. |
 | **Postconditions:** | On success, expense is removed |
 | **Normal Flow:** | 
-1. Claimant long clicks on the expense in the list&nbsp;
-2. System prompts claimant whether they wish to delete their expense&nbsp;
-3. Claimant selects delete&nbsp;
-4. System deletes the expense and updates the view&nbsp;
- |
+1. Claimant long clicks on the expense in the list&nbsp;<br>2. System prompts claimant whether they wish to delete their expense&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes the expense and updates the view&nbsp;|
 | **Alternative Flows:** | 3a.
 1. Claimant selects cancel&nbsp;
 2. System does not delete expense&nbsp;
@@ -131,8 +110,7 @@
 | **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change |
 | **Postconditions:** | On success, expense is edited |
 | **Normal Flow:** | 
-1. Claimant clicks on the expense in the list&nbsp;
-2. Claimant presses save and is taken to an overview of the claim&nbsp;
+1. Claimant clicks on the expense in the list&nbsp;<br>2. Claimant presses save and is taken to an overview of the claim&nbsp;
  |
 | **Alternative Flows:** | 2a.
 1. Claimant presses back before entering anything &nbsp;&nbsp;
@@ -152,10 +130,7 @@
 | **Trigger:** | Claimant clicks the edit/delete tags button in the settings menu |
 | **Preconditions:** | Claimant knows the tags they wish to rename |
 | **Postconditions:** | On success, all claims associated with the given edited tags have been updated to reflect new tag |
-| **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings   
-2. System changes to an edit tag activity  
-3. Claimant clicks on the tag that they wish to edit  
-4. System allows user to make changes to tag5. Claimant clicks back6. System updates tags |
+| **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings   <br>2. System changes to an edit tag activity  <br>3. Claimant clicks on the tag that they wish to edit  <br>4. System allows user to make changes to tag5. Claimant clicks back6. System updates tags |
 
 &nbsp;
 
