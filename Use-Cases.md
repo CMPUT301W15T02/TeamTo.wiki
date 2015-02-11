@@ -33,15 +33,7 @@
 | **Preconditions:** | Claimant knows the claim they want to edit and the fields they will change |
 | **Postconditions:** | On success, existing claim is edited to reflect the new information that the user has entered |
 | **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp;<br>2. System prompts claimant to edit, delete, or cancel&nbsp<br>3. Claimant selects edit&nbsp;<br>4. System shows edit screen&nbsp;<br>5. Claimant edits the fields that need updating&nbsp;<br>6. Claimant hits save in the action bar&nbsp;<br>7. System shows overview screen of the claim&nbsp;|
-| **Alternative Flows:** | 2a.
-<br>1. Claimant hits cancel&nbsp;
-<br>2. System does not do anything&nbsp;
-<br>5a. <br>In step 5 of the normal flow if the Claimant hits back before changing anything
-<br>1. System does not save edits&nbsp;
-<br>2. System returns to previous screen with claim unchanged&nbsp;
-<br>6a. In step 6 of the normal flow if the Claimant hits back after changing things
-<br>1. System does save edits&nbsp;
-<br>2. System returns to previous screen with claim changed&nbsp;|
+| **Alternative Flows:** | 2a.<br>1. Claimant hits cancel&nbsp;<br>2. System does not do anything&nbsp;<br>5a<br>In step 5 of the normal flow if the Claimant hits back before changing anything<br>1. System does not save edits&nbsp;<br>2. System returns to previous screen with claim unchanged&nbsp;<br>6a. In step 6 of the normal flow if the Claimant hits back after changing things<br>1. System does save edits&nbsp;<br>2. System returns to previous screen with claim changed&nbsp;|
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
 | **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a |
@@ -56,12 +48,7 @@
 | **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows the info about the expense that they wish to add. |
 | **Postconditions:** | On success, new expense is added to a claim |
 | **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter the required information&nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;|
-| **Alternative Flows:** | 2a.
-<br>1. Claimant presses back before entering anything &nbsp;&nbsp;
-<br>2. System does not save expense and returns to claim overview&nbsp;
-<br>4a. In step 4 of the normal flow if the claimant presses back 
-<br>1. System saves the expense&nbsp;
-<br>2. System returns to previous screen with new expense added&nbsp;|
+| **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System does not save expense and returns to claim overview&nbsp;<br>4a. In step 4 of the normal flow if the claimant presses back <br>1. System saves the expense&nbsp;<br>2. System returns to previous screen with new expense added&nbsp;|
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
