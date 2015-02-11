@@ -206,10 +206,20 @@
 | **Use Case ID:** | UC 7.0 |
 | --- | --- |
 | **Use Case Name:** | Submit Claim |
-| **Actors:** | Claimant |
+| **Actors:** | Claimant, Approver |
 | **Goal:** | Claimant submits existing claim |
 | **Trigger:** | Claimant clicks the submit claim button in settings |
 | **Preconditions:** | Claimant knows the claim they wish to submit, a claim has already been created |
 | **Postconditions:** | On success, the claim is updated to submitted. As well, no further changes are allowed to the claim. The claim is also sent to Approver for approval |
 |**Normal Flow:** |  1. Claimant clicks submit claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks user if they are sure &nbsp;  <br>3. Claimant clicks on "yes/submit"&nbsp;  <br>4. System changes status to submitted and locks the claim from edits&nbsp;  <br>5. System sends the claim to an approver to be approved&nbsp;|
 |**Alternative Flows:**  |<br>2a. If the claim is incomplete  <br> 1. System warns user that Claim is incomplete&nbsp;  <br>2. Continue at 3&nbsp;  
+
+| **Use Case ID:** | UC 8.0 |
+| --- | --- |
+| **Use Case Name:** | Return claim |
+| **Actors:** | Approver, Claimant |
+| **Goal:** | Approver returns claim to claimant |
+| **Trigger:** | Approver clicks the return button in the action bar |
+| **Preconditions:** | Approver has received a claim from the claimant |
+| **Postconditions:** | On success, the claim is updated to returned. The claim is sent to the claimant so they can make further changers |
+|**Normal Flow:** |  1. Approver clicks return claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks user if they are sure &nbsp;  <br>3. Claimant clicks on "yes/return"&nbsp;  <br>4. System changes status to returned&nbsp;  <br>5. System sends the claim to the claimant to be further edited&nbsp;|
