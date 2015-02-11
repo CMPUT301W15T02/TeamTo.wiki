@@ -41,8 +41,7 @@
 | **Trigger:** | Claimant long clicks a claim in the list |
 | **Preconditions:** | Claimant knows the claim they want to edit and the fields they will change |
 | **Postconditions:** | On success, existing claim is edited to reflect the new information that the user has entered |
-| **Normal Flow:** | 
-1. Claimant long clicks a claim in the list&nbsp;<br>2. System prompts claimant to edit, delete, or cancel&nbsp<br>3. Claimant selects edit&nbsp;<br>4. System shows edit screen&nbsp;<br>5. Claimant edits the fields that need updating&nbsp;<br>6. Claimant hits save in the action bar&nbsp;<br>7. System shows overview screen of the claim&nbsp;|
+| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp;<br>2. System prompts claimant to edit, delete, or cancel&nbsp<br>3. Claimant selects edit&nbsp;<br>4. System shows edit screen&nbsp;<br>5. Claimant edits the fields that need updating&nbsp;<br>6. Claimant hits save in the action bar&nbsp;<br>7. System shows overview screen of the claim&nbsp;|
 | **Alternative Flows:** | 2a.
 1. Claimant hits cancel&nbsp;
 2. System does not do anything&nbsp;
@@ -66,8 +65,7 @@
 | **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen |
 | **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows the info about the expense that they wish to add. |
 | **Postconditions:** | On success, new expense is added to a claim |
-| **Normal Flow:** | 
-1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter the required information&nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;|
+| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter the required information&nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;|
 | **Alternative Flows:** | 2a.
 1. Claimant presses back before entering anything &nbsp;&nbsp;
 2. System does not save expense and returns to claim overview&nbsp;
@@ -89,8 +87,7 @@
 | **Trigger:** | Claimant long clicks on expense in list |
 | **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change. |
 | **Postconditions:** | On success, expense is removed |
-| **Normal Flow:** | 
-1. Claimant long clicks on the expense in the list&nbsp;<br>2. System prompts claimant whether they wish to delete their expense&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes the expense and updates the view&nbsp;|
+| **Normal Flow:** | 1. Claimant long clicks on the expense in the list&nbsp;<br>2. System prompts claimant whether they wish to delete their expense&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes the expense and updates the view&nbsp;|
 | **Alternative Flows:** | 3a.
 1. Claimant selects cancel&nbsp;
 2. System does not delete expense&nbsp;
@@ -109,9 +106,7 @@
 | **Trigger:** | Claimant clicks on the expense in the list |
 | **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change |
 | **Postconditions:** | On success, expense is edited |
-| **Normal Flow:** | 
-1. Claimant clicks on the expense in the list&nbsp;<br>2. Claimant presses save and is taken to an overview of the claim&nbsp;
- |
+| **Normal Flow:** | 1. Claimant clicks on the expense in the list&nbsp;<br>2. Claimant presses save and is taken to an overview of the claim&nbsp;|
 | **Alternative Flows:** | 2a.
 1. Claimant presses back before entering anything &nbsp;&nbsp;
 2. System does not edit expense and returns to claim overview&nbsp;
@@ -143,13 +138,7 @@
 | **Trigger:** | Claimant clicks the edit/delete claims button in the settings menu |
 | **Preconditions:** | Claimant knows the tags they wish to remove |
 | **Postconditions:** | On success, all claims associated with the given tags have had the tag removed and the tag is no longer selectable |
-| **Normal Flow:** | 
-1. Claimant clicks edit/delete claims button in settings&nbsp;
-2. System changes to an edit tag activity&nbsp;
-3. Claimant long clicks on tag they wish to delete&nbsp;
-4. System prompts the user to delete or cancel&nbsp;
-5. Claimant clicks delete&nbsp;
-6. System removes tag&nbsp;
+| **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings&nbsp;<br>2. System changes to an edit tag activity&nbsp;<br>3. Claimant long clicks on tag they wish to delete&nbsp;<br>4. System prompts the user to delete or cancel&nbsp;<br>5. Claimant clicks delete&nbsp;<br>6. System removes tag&nbsp;
  |
 | **Alternative Flows:** | 2a.
 1. Claimant presses back before entering anything &nbsp;&nbsp;
@@ -172,13 +161,7 @@
 | **Trigger:** | Claimant clicks the edit/delete claims button in the settings menu |
 | **Preconditions:** | Claimant knows the tags they wish to add |
 | **Postconditions:** | On success, new tag choices will appear |
-| **Normal Flow:** | 
-1. Claimant clicks edit/delete claims button in settings&nbsp;
-2. System changes to an edit tag activity&nbsp;
-3. Claimant clicks the add tag button&nbsp;
-4. System prompts user to add a tag&nbsp;
-5. Claimant enters the name of the new tag&nbsp;
-6. System adds tag to the list of tags&nbsp;
+| **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings&nbsp;<br>2. System changes to an edit tag activity&nbsp;<br>3. Claimant clicks the add tag button&nbsp;<br>4. System prompts user to add a tag&nbsp;<br>5. Claimant enters the name of the new tag&nbsp;<br>6. System adds tag to the list of tags&nbsp;
  |
 | **Alternative Flows:** | 2a.
 1. Claimant presses back before entering anything &nbsp;&nbsp;
@@ -201,14 +184,7 @@
 | **Trigger:** | Claimant clicks on the tags in the edit/create claim view |
 | **Preconditions:** | Claimant knows the tags they wish to add |
 | **Postconditions:** | On success, a new tag is created that the claimant can use |
-| **Normal Flow:** | 
-1. Claimant clicks on the edit text box at bottom of dialog&nbsp;
-2. Claimant types in new tag&nbsp;
-3. Claimant presses add button&nbsp;
-4. System adds the tag to the available list&nbsp;
-5. Claimant selects tag&nbsp;
-6. Claimant hits back&nbsp;
-7. System adds tag to claim&nbsp;
+| **Normal Flow:** | 1. Claimant clicks on the edit text box at bottom of dialog&nbsp;<br>2. Claimant types in new tag&nbsp;<br>3. Claimant presses add button&nbsp;<br>4. System adds the tag to the available list&nbsp;<br>5. Claimant selects tag&nbsp;<br>6. Claimant hits back&nbsp;<br>7. System adds tag to claim&nbsp;
  |
 | **Alternative Flows:** | 2a.
 1. Claimant presses back before entering anything &nbsp;&nbsp;
@@ -229,13 +205,7 @@
 | **Preconditions:** | Claim is editable, claimant has a camera or has the picture in local memory |
 | **Postconditions:** | On success, a photo is attached to the associated expense |
 | **Normal Flow:** | 
-1. Claimant clicks photo icon&nbsp;
-2. System prompts user to take a photo or choose a photo from memory&nbsp;
-3. Claimant clicks on "take photo&nbsp;
-4. System launches camera app&nbsp;
-5. Claimant takes photo&nbsp;
-6. Claimant accepts the photo&nbsp;
-7. System attaches photo to expense and shows a preview on the button&nbsp;
+1. Claimant clicks photo icon&nbsp;<br>2. System prompts user to take a photo or choose a photo from memory&nbsp<br>3. Claimant clicks on "take photo&nbsp;<br>4. System launches camera app&nbsp;<br>5. Claimant takes photo&nbsp;<br>6. Claimant accepts the photo&nbsp;<br>7. System attaches photo to expense and shows a preview on the button&nbsp;
  |
 | **Alternative Flows:** | 3b. The photo has already been taken
 1. Claimant clicks on choose from memory&nbsp;
@@ -260,10 +230,8 @@
 | **Trigger:** | Claimant clicks the photo icon in expense view |
 | **Preconditions:** | Claimant has attached a picture to the expense |
 | **Postconditions:** | N/A |
-| **Normal Flow:** | 
-1. Claimant clicks photo icon&nbsp;
-2. System presents view of the attached photo&nbsp;
- |
+| **Normal Flow:** | 1. Claimant clicks photo icon&nbsp;<br>2. System presents view of the attached photo&nbsp;
+|
 | **Alternative Flows:** | N/A |
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
@@ -280,11 +248,8 @@
 | **Preconditions:** | Claimant has attached a picture to the expense |
 | **Postconditions:** | N/A |
 | **Normal Flow:** | 
-1. Claimant long clicks photo icon&nbsp;
-2. System prompts user to confirm deletion of photo&nbsp;
-3. Claimant selects delete&nbsp;
-4. System deletes photo&nbsp;
- |
+1. Claimant long clicks photo icon&nbsp;<br>2. System prompts user to confirm deletion of photo&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes photo&nbsp;
+|
 | **Alternative Flows:** | N/A |
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
@@ -301,11 +266,7 @@
 | **Preconditions:** | Claimant knows the claim they wish to submit, a claim has already been created |
 | **Postconditions:** | On success, the claim is updated to submitted. As well, no further changes are allowed to the claim. |
 **Normal Flow:**   
-1. Claimant clicks submit claim button in action bar dropdown&nbsp;  
-2. System prompts dialog that asks user if they are sure &nbsp;  
-3. Claimant clicks on "yes/submit"&nbsp;  
-4. System changes status to submitted and locks the claim from edits&nbsp;  
-5. System sends the claim to an approver to be approved&nbsp;  
+1. Claimant clicks submit claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks user if they are sure &nbsp;  <br>3. Claimant clicks on "yes/submit"&nbsp;  <br>4. System changes status to submitted and locks the claim from edits&nbsp;  <br>5. System sends the claim to an approver to be approved&nbsp;  
 **Alternative Flows:**  
 2a. If the claim is incomplete  
     1. System warns user that Claim is incomplete&nbsp;  
