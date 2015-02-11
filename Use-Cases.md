@@ -7,13 +7,7 @@
 | **Preconditions:** | Claimant knows their name, starting date of travel, ending date of travel, destination of travel and associated reason for travel |
 | **Postconditions:** | On success, new claim has been created with all of the required information and is listed in the claims list |
 | **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save and is taken to an overview of the claim&nbsp;
-|**Alternative Flows:**| 
-2a.  
-    1. Claimant presses back before entering anything &nbsp;&nbsp;
-    2. System does not save claim and returns claimant to previous screen&nbsp;  
-4a. In step 4 of the normal flow if the claimant presses back 
-        1. System saves the claim&nbsp;
-        2. System returns to previous screen with new claim listed&nbsp;
+|**Alternative Flows:**| 2a.  <br>1. Claimant presses back before entering anything &nbsp;&nbsp;   <br>2. System does not save claim and returns claimant to previous screen&nbsp;  <br>4a. In step 4 of the normal flow if the claimant presses back <br> 1. System saves the claim&nbsp;<br>2. System returns to previous screen with new claim listed&nbsp;
 |
 
 
