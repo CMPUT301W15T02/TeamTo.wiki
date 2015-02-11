@@ -6,11 +6,7 @@
 | **Trigger:** | Claimant clicks the Add Claim button in the action bar |
 | **Preconditions:** | Claimant knows their name, starting date of travel, ending date of travel, destination of travel and associated reason for travel |
 | **Postconditions:** | On success, new claim has been created with all of the required information and is listed in the claims list |
-| **Normal Flow:** | 
-1. Claimant clicks "Add claim" button in action bar&nbsp;
-2. System prompts claimant to enter the required information&nbsp;     
-3. System validates that the necessary information has been entered&nbsp;     
-4. Claimant presses save and is taken to an overview of the claim&nbsp;
+| **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information&nbsp;     3. System validates that the necessary information has been entered&nbsp;     4. Claimant presses save and is taken to an overview of the claim&nbsp;
 |  
 **Alternative Flows:**  
 2a.  
