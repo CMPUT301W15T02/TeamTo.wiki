@@ -38,7 +38,6 @@
 | **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a |
 
 
-
 | **Use Case ID:** | UC 3.0 |
 | --- | --- |
 | **Use Case Name:** | Rename tags |
