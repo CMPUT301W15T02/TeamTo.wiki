@@ -223,3 +223,15 @@
 | **Preconditions:** | Approver has received a claim from the claimant |
 | **Postconditions:** | On success, the claim is updated to returned. The claim is sent to the claimant so they can make further changers |
 |**Normal Flow:** |  1. Approver clicks return claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks user if they are sure &nbsp;  <br>3. Claimant clicks on "yes/return"&nbsp;  <br>4. System changes status to returned&nbsp;  <br>5. System sends the claim to the claimant to be further edited&nbsp;|
+
+
+| **Use Case ID:** | UC 8.1 |
+| --- | --- |
+| **Use Case Name:** | Approve claim |
+| **Actors:** | Approver, Claimant |
+| **Goal:** | Approver approves claim |
+| **Trigger:** | Approver clicks the approve button in the action bar |
+| **Preconditions:** | Approver has received a claim from the claimant |
+| **Postconditions:** | On success, the claim is approved. The claimant is informed that the claim has been approved |
+|**Normal Flow:** |  1. Approver clicks approve claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks user if they are sure &nbsp;  <br>3. Claimant clicks on "yes/approve"&nbsp;  <br>4. System changes status to approved&nbsp;  <br>5. System tells the claimant that the claim has been approved &nbsp;|
+
