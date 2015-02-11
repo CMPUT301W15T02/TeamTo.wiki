@@ -137,8 +137,8 @@
 | **Trigger:** | Claimant clicks on the expense in the list |
 | **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change |
 | **Postconditions:** | On success, expense is edited |
-| **Normal Flow:** | 1. Claimant clicks on the expense in the list&nbsp;<br>2. Claimant presses save and is taken to an overview of the claim&nbsp;|
-| **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System does not edit expense and returns to claim overview&nbsp;|
+| **Normal Flow:** | 1. Claimant clicks on the expense in the list&nbsp;<br>2. Claimant edits the various fields&nbsp;<br>3. Claimant presses save and is taken to an overview of the claim&nbsp;|
+| **Alternative Flows:** | 3a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System does not edit expense and returns to claim overview&nbsp;|
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
