@@ -181,7 +181,7 @@
 
 | **Use Case ID:** | UC 6.2 |
 | --- | --- |
-| **Use Case Name:** | View photo receipt |
+| **Use Case Name:** | Delete photo receipt |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant deletes photo associated with expense |
 | **Trigger:** | Claimant long clicks the photo icon |
