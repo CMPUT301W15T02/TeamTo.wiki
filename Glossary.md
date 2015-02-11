@@ -14,9 +14,6 @@ Source: http://dictionary.reference.com/
 
 **Approver** : a person who approves claims submitted by claimants
 
-**Approves** : to consent or agree to 
-
-
 
 #References
 
