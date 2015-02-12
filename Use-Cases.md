@@ -3,7 +3,7 @@
 | **Use Case ID:** | UC 1.0 |
 | --- | --- |
 | **Use Case Name:** | Add claim |
-| **Relates to: ** |US01.01.01, US01.02.01, US01.03.01, US01.06.01|
+| **Relates to:** |US01.01.01, US01.02.01, US01.03.01, US01.06.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant adds new claim |
 | **Trigger:** | Claimant clicks the Add Claim button in the action bar |
