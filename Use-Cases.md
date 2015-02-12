@@ -18,7 +18,7 @@
 | **Trigger:** | Claimant long clicks a claim in the list |
 | **Preconditions:** | Claimant knows the claim that they wish to delete and there is at least one claim listed |
 | **Postconditions:** | On success, the claim that was long pressed is removed |
-| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp; <br>2. System prompts claimant if they wish to delete, edit or cancel&nbsp; <br>3. Claimant selects delete&nbsp;<br>4. System deletes claim and removes it from list&nbsp;|
+| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp; <br>2. System prompts claimant if they wish to delete, edit or cancel&nbsp; <br>3. Claimant selects delete&nbsp;<br>4. System deletes claim &nbsp;4. System sorts claims&nbsp;5. System presents new sorted list&nbsp;|
 | **Alternative Flows:** | 3a.<br>1. Claimant selects cancel&nbsp;<br>2. System does not delete the claim&nbsp;|
 
 
@@ -31,7 +31,7 @@
 | **Trigger:** | Claimant long clicks a claim in the list |
 | **Preconditions:** | Claimant knows the claim they want to edit and the fields they will change |
 | **Postconditions:** | On success, existing claim is edited to reflect the new information that the user has entered |
-| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp;<br>2. System prompts claimant to edit, delete, or cancel&nbsp<br>3. Claimant selects edit&nbsp;<br>4. System shows edit screen&nbsp;<br>5. Claimant edits the fields that need updating&nbsp;<br>6. Claimant hits save in the action bar&nbsp;<br>7. System shows overview screen of the claim&nbsp;|
+| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp;<br>2. System prompts claimant to edit, delete, or cancel&nbsp<br>3. Claimant selects edit&nbsp;<br>4. System shows edit screen&nbsp;<br>5. Claimant edits the fields that need updating&nbsp;<br>6. Claimant hits save in the action bar&nbsp;<br>7. System sorts claims by start date&nbsp;<br>7. System shows overview screen of the claim&nbsp;|
 | **Alternative Flows:** | 2a.<br>1. Claimant hits cancel&nbsp;<br>2. System does not do anything&nbsp;<br>5a<br>In step 5 of the normal flow if the Claimant hits back before changing anything<br>1. System does not save edits&nbsp;<br>2. System returns to previous screen with claim unchanged&nbsp;<br>6a. In step 6 of the normal flow if the Claimant hits back after changing things<br>1. System does save edits&nbsp;<br>2. System returns to previous screen with claim changed&nbsp;|
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
@@ -234,4 +234,3 @@
 | **Preconditions:** | Approver has received a claim from the claimant |
 | **Postconditions:** | On success, the claim is approved. The claimant is informed that the claim has been approved |
 |**Normal Flow:** |  1. Approver clicks approve claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks user if they are sure &nbsp;  <br>3. Claimant clicks on "yes/approve"&nbsp;  <br>4. System changes status to approved&nbsp;  <br>5. System tells the claimant that the claim has been approved &nbsp;|
-
