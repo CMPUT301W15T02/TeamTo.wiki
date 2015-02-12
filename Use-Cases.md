@@ -1,3 +1,5 @@
+**Relates to: US01.01.01, US01.02.01, US01.03.01, US01.06.01**
+
 | **Use Case ID:** | UC 1.0 |
 | --- | --- |
 | **Use Case Name:** | Add claim |
@@ -9,6 +11,7 @@
 | **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save&nbsp; <br> 5. System sorts claims&nbsp; <br> 6. System takes user to overview screen&nbsp; 
 |**Alternative Flows:**| 2a.  <br>1. Claimant presses back before entering anything &nbsp;&nbsp;   <br>2. System does not save claim and returns claimant to previous screen&nbsp;  <br>4a.<br> 1. Claimant presses back <br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed&nbsp;|
 
+**Relates to: US01.04.01, US01.05.01, US02.01.01**
 
 | **Use Case ID:** | UC 1.1 |
 | --- | --- |
