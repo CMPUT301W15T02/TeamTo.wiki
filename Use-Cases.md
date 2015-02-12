@@ -1,5 +1,3 @@
-**Relates to: US01.01.01, US01.02.01, US01.03.01, US01.06.01**
-
 | **Use Case ID:** | UC 1.0 |
 | --- | --- |
 | **Use Case Name:** | Add claim |
@@ -12,11 +10,11 @@
 | **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save&nbsp; <br> 5. System sorts claims&nbsp; <br> 6. System takes user to overview screen&nbsp; 
 |**Alternative Flows:**| 2a.  <br>1. Claimant presses back before entering anything &nbsp;&nbsp;   <br>2. System does not save claim and returns claimant to previous screen&nbsp;  <br>4a.<br> 1. Claimant presses back <br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed&nbsp;|
 
-**Relates to: US01.05.01, US02.01.01**
 
 | **Use Case ID:** | UC 1.1 |
 | --- | --- |
 | **Use Case Name:** | Remove claim |
+| **Relates to:** |US01.05.01, US02.01.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant deletes a current claim |
 | **Trigger:** | Claimant long clicks a claim in the list |
@@ -25,11 +23,11 @@
 | **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp; <br>2. System prompts claimant if they wish to delete, edit or cancel&nbsp; <br>3. Claimant selects delete&nbsp;<br>4. System deletes claim &nbsp;4. System sorts claims&nbsp;5. System presents new sorted list&nbsp;|
 | **Alternative Flows:** | 3a.<br>1. Claimant selects cancel&nbsp;<br>2. System does not delete the claim&nbsp;|
 
-**Relates to: US01.04.01, US02.02.01**
 
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
 | **Use Case Name:** | Edit claim |
+| **Relates to:** |US01.04.01, US02.02.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant edits an existing claim |
 | **Trigger:** | Claimant long clicks a claim in the list |
@@ -41,11 +39,11 @@
 | **Includes:** | N/A |
 | **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a |
 
-**Relates to: US03.02.01**
 
 | **Use Case ID:** | UC 3.0 |
 | --- | --- |
 | **Use Case Name:** | Rename tags |
+| **Relates to:** |US03.02.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant edit existing tags |
 | **Trigger:** | Claimant clicks the edit/delete tags button in the settings menu |
@@ -54,11 +52,12 @@
 | **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings   <br>2. System changes to an edit tag activity  <br>3. Claimant clicks on the tag that they wish to edit  <br>4. System allows user to make changes to tag5. Claimant clicks back6. System updates tags |
 
 &nbsp;
-**Relates to: US03.02.01**
+
 
 | **Use Case ID:** | UC 3.1 |
 | --- | --- |
 | **Use Case Name:** | Remove tags |
+| **Relates to:** |US03.02.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant deletes existing tags |
 | **Trigger:** | Claimant clicks the edit/delete claims button in the settings menu |
@@ -70,11 +69,11 @@
 | **Includes:** | N/A |
 | **Notes and Issues:** | &nbsp; |
 
-**Relates to: US03.01.01**
 
 | **Use Case ID:** | UC 3.2 |
 | --- | --- |
 | **Use Case Name:** | Create tags |
+| **Relates to:** |US03.01.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant creates new tags |
 | **Trigger:** | Claimant clicks the edit/delete claims button in the settings menu |
@@ -91,6 +90,7 @@
 | **Use Case ID:** | UC 3.3 |
 | --- | --- |
 | **Use Case Name:** | Quick add tag |
+| **Relates to:** ||
 | **Actors:** | Claimant |
 | **Goal:** | Claimant creates a new tag |
 | **Trigger:** | Claimant clicks on the tags in the edit/create claim view |
@@ -105,6 +105,7 @@
 | **Use Case ID:** | UC 3.4 |
 | --- | --- |
 | **Use Case Name:** | Filter claims by tags |
+| **Relates to:** ||
 | **Actors:** | Claimant |
 | **Goal:** | Claimant filters claims |
 | **Trigger:** | Claimant clicks the filter button in the action bar |
@@ -115,6 +116,7 @@
 | **Use Case ID:** | UC 4.0 |
 | --- | --- |
 | **Use Case Name:** | Add expense |
+| **Relates to:** ||
 | **Actors:** | Claimant |
 | **Goal:** | Claimant adds new expense to claim |
 | **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen |
@@ -131,6 +133,7 @@
 | **Use Case ID:** | UC 4.1 |
 | --- | --- |
 | **Use Case Name:** | Remove expense |
+| **Relates to:** ||
 | **Actors:** | Claimant |
 | **Goal:** | Claimant removes expense |
 | **Trigger:** | Claimant long clicks on expense in list |
@@ -147,6 +150,7 @@
 | **Use Case ID:** | UC 4.2 |
 | --- | --- |
 | **Use Case Name:** | Edit expense |
+| **Relates to:** ||
 | **Actors:** | Claimant |
 | **Goal:** | Claimant adds edits expense |
 | **Trigger:** | Claimant clicks on the expense in the list |
@@ -163,6 +167,7 @@
 | **Use Case ID:** | UC 6.0 |
 | --- | --- |
 | **Use Case Name:** | Attach photo receipt |
+| **Relates to:** ||
 | **Actors:** | Claimant |
 | **Goal:** | Photo of receipt attached to an expense |
 | **Trigger:** | Claimant clicks the photo icon in expense view |
@@ -179,6 +184,7 @@
 | **Use Case ID:** | UC 6.1 |
 | --- | --- |
 | **Use Case Name:** | View photo receipt |
+| **Relates to:** ||
 | **Actors:** | Claimant |
 | **Goal:** | Claimant views the photo receipt |
 | **Trigger:** | Claimant clicks the photo icon in expense view |
@@ -195,6 +201,7 @@
 | **Use Case ID:** | UC 6.2 |
 | --- | --- |
 | **Use Case Name:** | Delete photo receipt |
+| **Relates to:** ||
 | **Actors:** | Claimant |
 | **Goal:** | Claimant deletes photo associated with expense |
 | **Trigger:** | Claimant long clicks the photo icon |
@@ -211,6 +218,7 @@
 | **Use Case ID:** | UC 7.0 |
 | --- | --- |
 | **Use Case Name:** | Submit Claim |
+| **Relates to:** ||
 | **Actors:** | Claimant, Approver |
 | **Goal:** | Claimant submits existing claim |
 | **Trigger:** | Claimant clicks the submit claim button in settings |
@@ -222,6 +230,7 @@
 | **Use Case ID:** | UC 8.0 |
 | --- | --- |
 | **Use Case Name:** | Return claim |
+| **Relates to:** ||
 | **Actors:** | Approver, Claimant |
 | **Goal:** | Approver returns claim to claimant |
 | **Trigger:** | Approver clicks the return button in the action bar |
@@ -233,6 +242,7 @@
 | **Use Case ID:** | UC 8.1 |
 | --- | --- |
 | **Use Case Name:** | Approve claim |
+| **Relates to:** ||
 | **Actors:** | Approver, Claimant |
 | **Goal:** | Approver approves claim |
 | **Trigger:** | Approver clicks the approve button in the action bar |
