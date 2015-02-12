@@ -14,7 +14,7 @@ Source: http://dictionary.reference.com/
 
 **Approver** : a person who approves claims submitted by claimants
 
-**Incompleteness Indicator** : fact that indicates the completeness of a claim as either "in progress", "submitted", "approved", or "returned".
+**Status Indicator** : fact that indicates the completeness of a claim as either "in progress", "submitted", "approved", or "returned".
 
 
 
