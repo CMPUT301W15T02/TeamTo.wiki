@@ -39,54 +39,6 @@
 | **Includes:** | N/A |
 | **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a |
 
-| **Use Case ID:** | UC 2.0 |		
-| --- | --- |		
-| **Use Case Name:** | Add expense |		
-| **Actors:** | Claimant |		
-| **Goal:** | Claimant adds new expense to claim |		
-| **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen |		
-| **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows the info about the expense that they wish to add. |		
-| **Postconditions:** | On success, new expense is added to a claim |		
-| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter the required information&nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;|		
-| **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System does not save expense and returns to claim overview&nbsp;<br>4a. In step 4 of the normal flow if the claimant presses back <br>1. System saves the expense&nbsp;<br>2. System returns to previous screen with new expense added&nbsp;|		
-| **Exceptions:** | N/A |		
-| **Includes:** | N/A |		
-| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |		
-		
-		
-		
-| **Use Case ID:** | UC 2.1 |		
-| --- | --- |		
-| **Use Case Name:** | Remove expense |		
-| **Actors:** | Claimant |		
-| **Goal:** | Claimant removes expense |		
-| **Trigger:** | Claimant long clicks on expense in list |		
-| **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change. |		
-| **Postconditions:** | On success, expense is removed |		
-| **Normal Flow:** | 1. Claimant long clicks on the expense in the list&nbsp;<br>2. System prompts claimant whether they wish to delete their expense&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes the expense and updates the view&nbsp;|		
-| **Alternative Flows:** | 3a.<br>1. Claimant selects cancel&nbsp;<br>2. System does not delete expense&nbsp;|		
-| **Exceptions:** | N/A |		
-| **Includes:** | N/A |		
-| **Notes and Issues:** | &nbsp; |		
-		
-		
-		
-| **Use Case ID:** | UC 2.2 |		
-| --- | --- |		
-| **Use Case Name:** | Edit expense |		
-| **Actors:** | Claimant |		
-| **Goal:** | Claimant adds edits expense |		
-| **Trigger:** | Claimant clicks on the expense in the list |		
-| **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change |		
-| **Postconditions:** | On success, expense is edited |		
-| **Normal Flow:** | 1. Claimant clicks on the expense in the list&nbsp;<br>2. Claimant presses save and is taken to an overview of the claim&nbsp;|		
-| **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System does not edit expense and returns to claim overview&nbsp;|		
-| **Exceptions:** | N/A |		
-| **Includes:** | N/A |		
-| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |		
-		
-
-
 | **Use Case ID:** | UC 3.0 |
 | --- | --- |
 | **Use Case Name:** | Rename tags |
