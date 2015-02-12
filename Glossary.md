@@ -2,7 +2,7 @@
 
 Source: http://dictionary.reference.com/
 
-**Claimant** : a Person who makes a claim
+**Claimant** : a person who makes a claim
 
 **Claim (Expense Claim)** : A record of incurred expenses with relevant information.
 
@@ -10,7 +10,7 @@ Source: http://dictionary.reference.com/
 
 **Alphanumeric** : (of a set of characters) including letters, numbers, and, often, special characters, as punctuation marks 
 
-**Tag** : a descriptive word or phrase applied to a person, group, organization, etc., as a label or means of identification; epithet. 
+**Tag** : A short keyword assigned to a claim to assist in searches. 
 
 **Approver** : a person who approves claims submitted by claimants
 
