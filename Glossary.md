@@ -4,9 +4,9 @@ Source: http://dictionary.reference.com/
 
 **Claimant** : a Person who makes a claim
 
-**Claim** : a request or demand for payment in accordance with an insurance policy, a workers' compensation law, etc. 
+**Claim (Expense Claim)** : a request or demand for payment in accordance with an insurance policy, a workers' compensation law, etc. 
 
-**Expense** : a cost or charge with associated details. 
+**Expense (Expense Item)** : a cost or charge with associated details. 
 
 **Alphanumeric** : (of a set of characters) including letters, numbers, and, often, special characters, as punctuation marks 
 
