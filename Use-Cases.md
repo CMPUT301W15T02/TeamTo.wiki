@@ -11,7 +11,7 @@
 | **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save&nbsp; <br> 5. System sorts claims&nbsp; <br> 6. System takes user to overview screen&nbsp; 
 |**Alternative Flows:**| 2a.  <br>1. Claimant presses back before entering anything &nbsp;&nbsp;   <br>2. System does not save claim and returns claimant to previous screen&nbsp;  <br>4a.<br> 1. Claimant presses back <br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed&nbsp;|
 
-**Relates to: US01.04.01, US01.05.01, US02.01.01**
+**Relates to: US01.05.01, US02.01.01**
 
 | **Use Case ID:** | UC 1.1 |
 | --- | --- |
@@ -24,7 +24,7 @@
 | **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp; <br>2. System prompts claimant if they wish to delete, edit or cancel&nbsp; <br>3. Claimant selects delete&nbsp;<br>4. System deletes claim &nbsp;4. System sorts claims&nbsp;5. System presents new sorted list&nbsp;|
 | **Alternative Flows:** | 3a.<br>1. Claimant selects cancel&nbsp;<br>2. System does not delete the claim&nbsp;|
 
-
+**Relates to: US01.04.01, US02.02.01**
 
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
