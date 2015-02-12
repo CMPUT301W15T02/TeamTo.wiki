@@ -169,7 +169,7 @@
 | **Postconditions:** | On success, a photo is attached to the associated expense |
 | **Normal Flow:** | 1. Claimant clicks photo icon&nbsp;<br>2. System prompts user to take a photo or choose a photo from memory&nbsp<br>3. Claimant clicks on "take photo&nbsp;<br>4. System launches camera app&nbsp;<br>5. Claimant takes photo&nbsp;<br>6. Claimant accepts the photo&nbsp;<br>7. System attaches photo to expense and shows a preview on the button&nbsp;|
 | **Alternative Flows:** | 3b. The photo has already been taken<br>1. Claimant clicks on choose from memory&nbsp<br>2. System takes user to gallery app&nbsp;<br>3. Claimant selects photo from selection&nbsp;<br>4. Continue from 6)&nbsp;<br>4b. The claimant cancels<br>1. Claimant presses back or cancel&nbsp;<br>2. System does not update button or attach photo&nbsp;|
-| **Exceptions:** | N/A |
+| **Exceptions:** | If photo is too large it should be compressed |
 | **Includes:** | N/A |
 | **Notes and Issues:** | &nbsp; |
 
