@@ -40,6 +40,7 @@
 | **Includes:** | N/A |
 | **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a |
 
+**Relates to: US03.02.01**
 
 | **Use Case ID:** | UC 3.0 |
 | --- | --- |
@@ -53,6 +54,7 @@
 
 &nbsp;
 
+**Relates to: US03.02.01**
 
 | **Use Case ID:** | UC 3.1 |
 | --- | --- |
@@ -68,7 +70,7 @@
 | **Includes:** | N/A |
 | **Notes and Issues:** | &nbsp; |
 
-
+**Relates to: US03.01.01**
 
 | **Use Case ID:** | UC 3.2 |
 | --- | --- |
