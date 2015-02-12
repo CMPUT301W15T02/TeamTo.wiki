@@ -1,7 +1,7 @@
 | **Use Case ID:** | UC 1.0 |
 | --- | --- |
 | **Use Case Name:** | Add claim |
-| **Relates to:** |US01.01.01, US01.02.01, US01.03.01, US01.06.01|
+| **Relates to:** |US01.01.01, US01.02.01, US01.03.01, US01.06.01, US03.01.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant adds new claim |
 | **Trigger:** | Claimant clicks the Add Claim button in the action bar |
@@ -27,7 +27,7 @@
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
 | **Use Case Name:** | Edit claim |
-| **Relates to:** |US01.04.01, US02.02.01|
+| **Relates to:** |US01.04.01, US02.02.01, US03.01.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant edits an existing claim |
 | **Trigger:** | Claimant long clicks a claim in the list |
@@ -72,7 +72,7 @@
 | **Use Case ID:** | UC 3.2 |
 | --- | --- |
 | **Use Case Name:** | Create tags |
-| **Relates to:** |US03.01.01|
+| **Relates to:** |US03.02.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant creates new tags |
 | **Trigger:** | Claimant clicks the edit/delete claims button in the settings menu |
@@ -89,7 +89,7 @@
 | **Use Case ID:** | UC 3.3 |
 | --- | --- |
 | **Use Case Name:** | Quick add tag |
-| **Relates to:** ||
+| **Relates to:** |US03.02.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant creates a new tag |
 | **Trigger:** | Claimant clicks on the tags in the edit/create claim view |
@@ -104,7 +104,7 @@
 | **Use Case ID:** | UC 3.4 |
 | --- | --- |
 | **Use Case Name:** | Filter claims by tags |
-| **Relates to:** ||
+| **Relates to:** |US03.03.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant filters claims |
 | **Trigger:** | Claimant clicks the filter button in the action bar |
@@ -115,7 +115,7 @@
 | **Use Case ID:** | UC 4.0 |
 | --- | --- |
 | **Use Case Name:** | Add expense |
-| **Relates to:** ||
+| **Relates to:** |US04.01.01, US04.02.01,US04.03.01, US04.04.01, US04.08.01,US05.01.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant adds new expense to claim |
 | **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen |
@@ -132,7 +132,7 @@
 | **Use Case ID:** | UC 4.1 |
 | --- | --- |
 | **Use Case Name:** | Remove expense |
-| **Relates to:** ||
+| **Relates to:** |US04.07.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant removes expense |
 | **Trigger:** | Claimant long clicks on expense in list |
@@ -149,7 +149,7 @@
 | **Use Case ID:** | UC 4.2 |
 | --- | --- |
 | **Use Case Name:** | Edit expense |
-| **Relates to:** ||
+| **Relates to:** |US04.05.01, US04.06.01,US05.01.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant adds edits expense |
 | **Trigger:** | Claimant clicks on the expense in the list |
@@ -166,7 +166,7 @@
 | **Use Case ID:** | UC 6.0 |
 | --- | --- |
 | **Use Case Name:** | Attach photo receipt |
-| **Relates to:** ||
+| **Relates to:** |US06.01.01,US06.04.01|
 | **Actors:** | Claimant |
 | **Goal:** | Photo of receipt attached to an expense |
 | **Trigger:** | Claimant clicks the photo icon in expense view |
@@ -183,7 +183,7 @@
 | **Use Case ID:** | UC 6.1 |
 | --- | --- |
 | **Use Case Name:** | View photo receipt |
-| **Relates to:** ||
+| **Relates to:** |US06.02.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant views the photo receipt |
 | **Trigger:** | Claimant clicks the photo icon in expense view |
@@ -200,7 +200,7 @@
 | **Use Case ID:** | UC 6.2 |
 | --- | --- |
 | **Use Case Name:** | Delete photo receipt |
-| **Relates to:** ||
+| **Relates to:** |US06.03.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant deletes photo associated with expense |
 | **Trigger:** | Claimant long clicks the photo icon |
@@ -217,7 +217,7 @@
 | **Use Case ID:** | UC 7.0 |
 | --- | --- |
 | **Use Case Name:** | Submit Claim |
-| **Relates to:** ||
+| **Relates to:** |US07.01.01,US07.02.01|
 | **Actors:** | Claimant, Approver |
 | **Goal:** | Claimant submits existing claim |
 | **Trigger:** | Claimant clicks the submit claim button in settings |
