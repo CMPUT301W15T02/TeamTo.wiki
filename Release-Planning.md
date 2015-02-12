@@ -10,6 +10,8 @@
 * UC 4.1 Remove Expense
 * UC 4.2 Edit Expense
 * UC 7.0 Submit Claim
+* UC 8.0 Return Claim
+* UC 8.1 Approve Claim
 
 #Part 5
 
