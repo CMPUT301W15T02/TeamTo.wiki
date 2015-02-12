@@ -53,7 +53,6 @@
 | **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings   <br>2. System changes to an edit tag activity  <br>3. Claimant clicks on the tag that they wish to edit  <br>4. System allows user to make changes to tag5. Claimant clicks back6. System updates tags |
 
 &nbsp;
-
 **Relates to: US03.02.01**
 
 | **Use Case ID:** | UC 3.1 |
