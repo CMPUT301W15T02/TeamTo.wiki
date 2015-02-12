@@ -17,6 +17,7 @@ Source: http://dictionary.reference.com/
 **Incompleteness Indicator** : fact that indicates the completeness of a claim as either "in progress", "submitted", "approved", or "returned".
 
 
+
 #References
 
 [Expensify](https://play.google.com/store/apps/details?id=org.me.mobiexpensifyg&hl=en)
