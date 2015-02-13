@@ -290,4 +290,14 @@
 |**Normal Flow:** |  1. Approver clicks thumbnail of photo in the expense view&nbsp;  <br>2. System presents image of the photo &nbsp; |
 | **Includes:** | UC 8.2, UC 8.3 |
 
+| **Use Case ID:** | UC 9.0 |
+| --- | --- |
+| **Use Case Name:** | Push to the cloud |
+| **Relates to:** | US09.01.01 |
+| **Actors:** | Claimant, Approver |
+| **Goal:** | Users offline work will be pushed to the cloud |
+| **Trigger:** | User gets some sort of internet connection |
+| **Preconditions:** | User has been offline |
+| **Postconditions:** | On success, data has been pushed to the cloud |
+|**Normal Flow:** |  1. System gains internet access&nbsp;  <br>2. System saves data to the cloud &nbsp; |
 
