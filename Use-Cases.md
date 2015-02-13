@@ -229,7 +229,7 @@
 | **Use Case ID:** | UC 8.0 |
 | --- | --- |
 | **Use Case Name:** | Return claim |
-| **Relates to:** ||
+| **Relates to:** |US08.07.01, US08.06.01, US08.09.01|
 | **Actors:** | Approver, Claimant |
 | **Goal:** | Approver returns claim to claimant |
 | **Trigger:** | Approver clicks the return button in the action bar |
@@ -244,7 +244,7 @@
 | **Use Case ID:** | UC 8.1 |
 | --- | --- |
 | **Use Case Name:** | Approve claim |
-| **Relates to:** ||
+| **Relates to:** |US08.08.01, US08.06.01|
 | **Actors:** | Approver, Claimant |
 | **Goal:** | Approver approves claim |
 | **Trigger:** | Approver clicks the approve button in the action bar |
@@ -258,7 +258,7 @@
 | **Use Case ID:** | UC 8.2 |
 | --- | --- |
 | **Use Case Name:** | View claims |
-| **Relates to:** ||
+| **Relates to:** |US08.01.01, US08.02.01|
 | **Actors:** | Approver |
 | **Goal:** | Approver views claims needing approval |
 | **Trigger:** | Approver logs in |
@@ -269,7 +269,7 @@
 | **Use Case ID:** | UC 8.3 |
 | --- | --- |
 | **Use Case Name:** | View specific claim |
-| **Relates to:** ||
+| **Relates to:** |US08.03.01,US08.04.01|
 | **Actors:** | Approver |
 | **Goal:** | Approver views claim overview |
 | **Trigger:** | Approver clicks the claim they wish to view |
@@ -281,7 +281,7 @@
 | **Use Case ID:** | UC 8.4 |
 | --- | --- |
 | **Use Case Name:** | View photo for submitted claim |
-| **Relates to:** ||
+| **Relates to:** |US08.05.01|
 | **Actors:** | Approver |
 | **Goal:** | Approver views photo receipt for expense item |
 | **Trigger:** | Approver clicks thumbnail of photo in expense view |
@@ -300,4 +300,3 @@
 | **Preconditions:** | User has been offline |
 | **Postconditions:** | On success, data has been pushed to the cloud |
 |**Normal Flow:** |  1. System gains internet access&nbsp;  <br>2. System saves data to the cloud &nbsp; |
-
