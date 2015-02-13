@@ -27,7 +27,7 @@
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
 | **Use Case Name:** | Edit claim |
-| **Relates to:** |US01.04.01, US02.02.01, US03.01.01|
+| **Relates to:** |US01.04.01, US02.02.01, US03.01.01, US07.03.01,US07.04.01,US07.05.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant edits an existing claim |
 | **Trigger:** | Claimant long clicks a claim in the list |
@@ -35,7 +35,7 @@
 | **Postconditions:** | On success, existing claim is edited to reflect the new information that the user has entered |
 | **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp;<br>2. System prompts claimant to edit, delete, or cancel&nbsp<br>3. Claimant selects edit&nbsp;<br>4. System shows edit screen&nbsp;<br>5. Claimant edits the fields that need updating&nbsp;<br>6. Claimant hits save in the action bar&nbsp;<br>7. System sorts claims by start date&nbsp;<br>7. System shows overview screen of the claim&nbsp;|
 | **Alternative Flows:** | 2a.<br>1. Claimant hits cancel&nbsp;<br>2. System does not do anything&nbsp;<br>5a<br>In step 5 of the normal flow if the Claimant hits back before changing anything<br>1. System does not save edits&nbsp;<br>2. System returns to previous screen with claim unchanged&nbsp;<br>6a. In step 6 of the normal flow if the Claimant hits back after changing things<br>1. System does save edits&nbsp;<br>2. System returns to previous screen with claim changed&nbsp;|
-| **Exceptions:** | N/A |
+| **Exceptions:** | If claim is submitted or approved and user attempts to make any changes other than tags show a toast indicating it is locked |
 | **Includes:** | N/A |
 | **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a |
 
