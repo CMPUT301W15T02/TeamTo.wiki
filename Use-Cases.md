@@ -235,7 +235,10 @@
 | **Trigger:** | Approver clicks the return button in the action bar |
 | **Preconditions:** | Approver has received a claim from the claimant |
 | **Postconditions:** | On success, the claim is updated to returned. The claim is sent to the claimant so they can make further changers |
-|**Normal Flow:** |  1. Approver clicks return claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks user if they are sure &nbsp;  <br>3. Claimant clicks on "yes/return"&nbsp;  <br>4. System changes status to returned&nbsp;  <br>5. System sends the claim to the claimant to be further edited&nbsp;|
+|**Normal Flow:** |  1. Approver clicks return claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks approver to enter a comment &nbsp;  <br>3. Approver types in comment and hits "send"&nbsp;  <br>4. System changes status to returned&nbsp;  <br>5. System sends the claim to the claimant with the approvers name and comments&nbsp;|
+| **Alternative Flows:** | N/A |
+| **Exceptions:** | If user is both the claimant and informant then send a toast that they cannot return their own claims |
+| **Includes:** | N/A |
 
 
 | **Use Case ID:** | UC 8.1 |
@@ -247,4 +250,44 @@
 | **Trigger:** | Approver clicks the approve button in the action bar |
 | **Preconditions:** | Approver has received a claim from the claimant |
 | **Postconditions:** | On success, the claim is approved. The claimant is informed that the claim has been approved |
-|**Normal Flow:** |  1. Approver clicks approve claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks user if they are sure &nbsp;  <br>3. Claimant clicks on "yes/approve"&nbsp;  <br>4. System changes status to approved&nbsp;  <br>5. System tells the claimant that the claim has been approved &nbsp;|
+|**Normal Flow:** |  1. Approver clicks approve claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks approver to enter a comment &nbsp;  <br>3. Approver types in a comment and hits "send"&nbsp;  <br>4. System changes status to approved&nbsp;  <br>5. System tells the claimant that the claim has been approved and gives the approvers name and comments &nbsp;|
+| **Alternative Flows:** | N/A |
+| **Exceptions:** | If user is both the claimant and informant then send a toast that they cannot return their own claims |
+| **Includes:** | N/A |
+
+| **Use Case ID:** | UC 8.2 |
+| --- | --- |
+| **Use Case Name:** | View claims |
+| **Relates to:** ||
+| **Actors:** | Approver |
+| **Goal:** | Approver views claims needing approval |
+| **Trigger:** | Approver logs in |
+| **Preconditions:** | Approver has some claims to review |
+| **Postconditions:** | On success, approver views claims |
+|**Normal Flow:** |  1. Approver logs in as an approver&nbsp;  <br>2. System system displays claims sorted by start date from oldest to newest&nbsp;|
+
+| **Use Case ID:** | UC 8.3 |
+| --- | --- |
+| **Use Case Name:** | View specific claim |
+| **Relates to:** ||
+| **Actors:** | Approver |
+| **Goal:** | Approver views claim overview |
+| **Trigger:** | Approver clicks the claim they wish to view |
+| **Preconditions:** | There is at least one submitted claim |
+| **Postconditions:** | On success, the approver views the details of the claim |
+|**Normal Flow:** |  1. Approver clicks claim in the list of claims&nbsp;  <br>2. System displays the claim with relevant expense items listed &nbsp;  <br>3. Approver clicks on relevant expense items they wish to view&nbsp;  <br>4. System presents a view showing relevant details for that expense |
+| **Includes:** | UC 8.2 |
+
+| **Use Case ID:** | UC 8.4 |
+| --- | --- |
+| **Use Case Name:** | View photo for submitted claim |
+| **Relates to:** ||
+| **Actors:** | Approver |
+| **Goal:** | Approver views photo receipt for expense item |
+| **Trigger:** | Approver clicks thumbnail of photo in expense view |
+| **Preconditions:** | Approver has received a claim, claim has an expense with an attached photo |
+| **Postconditions:** | On success, the photo receipt is viewed |
+|**Normal Flow:** |  1. Approver clicks thumbnail of photo in the expense view&nbsp;  <br>2. System presents image of the photo &nbsp; |
+| **Includes:** | UC 8.2, UC 8.3 |
+
+
