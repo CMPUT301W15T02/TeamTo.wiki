@@ -20,7 +20,7 @@
 | **Trigger:** | Claimant long clicks a claim in the list |
 | **Preconditions:** | Claimant knows the claim that they wish to delete and there is at least one claim listed |
 | **Postconditions:** | On success, the claim that was long pressed is removed |
-| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp; <br>2. System prompts claimant if they wish to delete, edit or cancel&nbsp; <br>3. Claimant selects delete&nbsp;<br>4. System deletes claim &nbsp;4. System sorts claims&nbsp;5. System presents new sorted list&nbsp;|
+| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp; <br>2. System prompts claimant if they wish to delete, edit or cancel&nbsp; <br>3. Claimant selects delete&nbsp;  <br>4. System deletes claim &nbsp;  <br>5. System sorts claims&nbsp;  <br>6. System presents new sorted list&nbsp;|
 | **Alternative Flows:** | 3a.<br>1. Claimant selects cancel&nbsp;<br>2. System does not delete the claim&nbsp;|
 
 
@@ -79,7 +79,7 @@
 | **Preconditions:** | Claimant knows the tags they wish to add |
 | **Postconditions:** | On success, new tag choices will appear |
 | **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings&nbsp;<br>2. System changes to an edit tag activity&nbsp;<br>3. Claimant clicks the add tag button&nbsp;<br>4. System prompts user to add a tag&nbsp;<br>5. Claimant enters the name of the new tag&nbsp;<br>6. System adds tag to the list of tags&nbsp;|
-| **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System simply returns to previous screen&nbsp;<br>5a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp<br>2. System does not save new tag&nbsp;|
+| **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;  <br>2. System simply returns to previous screen&nbsp;<br>  5a.<br>1. Claimant presses back before entering anything &nbsp;  <br>2. System does not save new tag&nbsp;|
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
 | **Notes and Issues:** | &nbsp; |
@@ -173,7 +173,7 @@
 | **Preconditions:** | Claim is editable, claimant has a camera or has the picture in local memory |
 | **Postconditions:** | On success, a photo is attached to the associated expense |
 | **Normal Flow:** | 1. Claimant clicks photo icon&nbsp;<br>2. System prompts user to take a photo or choose a photo from memory&nbsp<br>3. Claimant clicks on "take photo&nbsp;<br>4. System launches camera app&nbsp;<br>5. Claimant takes photo&nbsp;<br>6. Claimant accepts the photo&nbsp;<br>7. System attaches photo to expense and shows a preview on the button&nbsp;|
-| **Alternative Flows:** | 3b. The photo has already been taken<br>1. Claimant clicks on choose from memory&nbsp<br>2. System takes user to gallery app&nbsp;<br>3. Claimant selects photo from selection&nbsp;<br>4. Continue from 6)&nbsp;<br>4b. The claimant cancels<br>1. Claimant presses back or cancel&nbsp;<br>2. System does not update button or attach photo&nbsp;|
+| **Alternative Flows:** | 3b. The photo has already been taken<br> 1. Claimant clicks on choose from memory&nbsp; <br>2. System takes user to gallery app&nbsp;<br>3. Claimant selects photo from selection&nbsp;<br>4. Continue from 6)&nbsp;<br>4b. The claimant cancels<br>1. Claimant presses back or cancel&nbsp;<br>2. System does not update button or attach photo&nbsp;|
 | **Exceptions:** | If photo is too large it should be compressed |
 | **Includes:** | N/A |
 | **Notes and Issues:** | &nbsp; |
