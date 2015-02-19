@@ -1,0 +1,16 @@
+# Requirement Specification -- Excellent (3/3)
+  * Very good!
+  * Would be better if the Junit tests actually ran, even though they can (and will) fail at this point. If it can't run, it isn't really a functioning test. Dumby classes and methods are ok to start.
+  * Some of the use cases are "godlike." e.g. UC1.0 and UC4.0. Since they need to handle all of those User Stories, it may be easy to forget to test one specific part of them. If you break them down into smaller use cases then it is easy to have several tests each for a very specific requirement.
+
+# User Interface Mockups and Storyboard -- Satisfactory (1/2)
+  * No comments or explanation of your UI pictures. From the assignment spec:  "with comments describing the important elements."
+  * No storyboard. "Also, provide one storyboard sequence for a non-trivial but coherent scenario of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input."
+
+# Release Planning -- Excellent (1/1)
+  * Would like to see one or two lines of rationale. Explain what made you separate the tasks as you did.
+
+# Glossary -- Excellent (1/1)
+
+# Summary -- (5/6)
+  * Good job :)
