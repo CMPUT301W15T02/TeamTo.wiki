@@ -1,13 +1,13 @@
-![Login Screen](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/Login%20Screen.png)
-    
-![Claims List](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/Claims%20List.png)
-    
-![Claim Overview](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/Claim%20Overview.png)
-    
-![Create/Edit Claim](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/Edit%20claim.png)
-    
-![Expense Overview](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/Expense%20View.png)
-    
-![Tag Management](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/Tags%20Edit.png)
-    
-![Tag dialog](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/Tag%20dialog.png)
+![Login](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Login.png)
+  
+![Claims List](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Claims%20List.png)
+  
+![Create/Edit Claim](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Create:Edit%20Claim.png)
+
+![Claim Overview](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Claim%20Overview.jpg)
+  
+![Add/Edit Expense](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Add:Edit%20Expense.png)
+
+![Tag Manager](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Tag%20Manager.png)
+  
+![Tag Dialog](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Tag%20Dialog.png)
