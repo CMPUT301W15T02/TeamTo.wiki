@@ -116,7 +116,7 @@
 | **Use Case ID:** | UC 4.0 |
 | --- | --- |
 | **Use Case Name:** | View expenses |
-| **Relates to:** |US04.05.01|
+| **Relates to:** |US04.05.01, US05.01.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant wants to view list of expense of an existing claim. |
 | **Trigger:** | Claimant clicks on a claim on the claim view screen |
