@@ -206,7 +206,6 @@
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
-. If you break them down into smaller use cases then it is easy to have several tests each for a very specific requirement.
 
 
 | **Use Case ID:** | UC 6.0 |
