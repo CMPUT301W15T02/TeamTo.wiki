@@ -8,10 +8,10 @@
   * No storyboard. "Also, provide one storyboard sequence for a non-trivial but coherent scenario of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input."
   * EDIT: Storyboard was in Doc, not the Wiki. In the future please have everything right in the Wiki. The storyboard could also use more textual explanation, like the UI.
 
-# Release Planning -- Excellent (1/1)
+# Release Planning -- Excellent (0.5/0.5)
   * Would like to see one or two lines of rationale. Explain what made you separate the tasks as you did.
 
-# Glossary -- Excellent (1/1)
+# Glossary -- Excellent (0.5/0.5)
 
 # Summary -- (5.5/6)
   * Good job :)
