@@ -170,7 +170,7 @@
 | **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen,  Claimant knows the info about the expense that they wish to add. |
 | **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows knows the info about the expense that they wish to add.  |
 | **Postconditions:** | On success, new expense is added to a claim, flag on incompleteness will show up next to the new expense added. |
-| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information, and select a category and currency from their drop-down menus. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;<br>5. New expense added shows a flag of incompleteness next to it.|
+| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;<br>5. New expense added shows a flag of incompleteness next to it.|
 | **Exceptions:** | N/A |
 | **Includes:** | UC 4.1 |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
