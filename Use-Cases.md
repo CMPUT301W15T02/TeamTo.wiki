@@ -140,7 +140,7 @@
 | **Postconditions:** | On success, new expense is added to a claim |
 | **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter the required information&nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;|
 | **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System does not save expense and returns to claim overview&nbsp;<br>4a. In step 4 of the normal flow if the claimant presses back <br>1. System saves the expense&nbsp;<br>2. System returns to previous screen with new expense added&nbsp;|
-| **Exceptions:** | N/A |
+| **Exceptions:** | If claim is already approved, then new expenses cannot be added. |
 | **Includes:** | N/A |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
 
@@ -187,7 +187,7 @@
 | **Postconditions:** | On success, expense is removed |
 | **Normal Flow:** | 1. Claimant long clicks on the expense in the list&nbsp;<br>2. System prompts claimant whether they wish to delete their expense&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes the expense and updates the view&nbsp;|
 | **Alternative Flows:** | 3a.<br>1. Claimant selects cancel&nbsp;<br>2. System does not delete expense&nbsp;|
-| **Exceptions:** | N/A |
+| **Exceptions:** | If claim is already approved, then existing expenses cannot be deleted. |
 | **Includes:** | N/A |
 | **Notes and Issues:** | &nbsp; |
 
@@ -203,7 +203,7 @@
 | **Postconditions:** | On success, expense is edited |
 | **Normal Flow:** | 1. Claimant clicks on the expense in the list&nbsp;<br>2. Claimant edits the various fields&nbsp;<br>3. Claimant presses save and is taken to an overview of the claim&nbsp;|
 | **Alternative Flows:** | 3a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System does not edit expense and returns to claim overview&nbsp;|
-| **Exceptions:** | N/A |
+| **Exceptions:** | If claim is already approved, then existing expenses cannot be edited. |
 | **Includes:** | N/A |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
 
