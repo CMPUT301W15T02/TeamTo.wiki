@@ -11,3 +11,7 @@
 ![Tag Manager](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Tag%20Manager.png)
   
 ![Tag Dialog](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Tag%20Dialog.png)
+  
+![Expense Overview](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Expense%20View.png)
+  
+![Submitted Claims List](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Submitted%20Claims%20List.png)
