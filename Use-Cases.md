@@ -112,7 +112,24 @@
 | **Postconditions:** | On success, list of claims is filtered by the user selected tags |
 | **Normal Flow:** | 1. Claimant clicks "Filter claim" button in action bar&nbsp; <br> 2. System prompts claimant to select the tags to filter by&nbsp; <br> 3. System removes claims from view that do not have the necessary tags&nbsp; 
 
+
 | **Use Case ID:** | UC 4.0 |
+| --- | --- |
+| **Use Case Name:** | View expenses |
+| **Relates to:** |US04.05.01|
+| **Actors:** | Claimant |
+| **Goal:** | Claimant wants to view list of expense of an existing claim. |
+| **Trigger:** | Claimant clicks on a claim on the claim view screen |
+| **Preconditions:** | Claimant has created a claim and knows the claim they want to view the corresponding expenses. |
+| **Postconditions:** | On success, a view of expenses will be visible.|
+| **Normal Flow:** | 1. Claimant clicks on a claim in the claim list view. &nbsp;<br>2. System find corresponding list of expenses. &nbsp;<br>3. Claimant is taken to an overview of the claim and its expenses. &nbsp;|
+| **Alternative Flows:** | N/A |
+| **Exceptions:** | N/A |
+| **Includes:** | N/A |
+| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
+
+
+| **Use Case ID:** | UC 4.1 |
 | --- | --- |
 | **Use Case Name:** | Add expense |
 | **Relates to:** |US04.01.01, US04.02.01,US04.03.01, US04.04.01, US04.08.01,US05.01.01|
@@ -129,7 +146,37 @@
 
 
 
-| **Use Case ID:** | UC 4.1 |
+| **Use Case ID:** | UC 4.1.1 |
+| --- | --- |
+| **Use Case Name:** | Selecting category and currency of expense |
+| **Relates to:** |US04.01.01, US04.02.01|
+| **Actors:** | Claimant |
+| **Goal:** | Claimant chooses a category and currency for the expense |
+| **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen, can view drop-down menus (spinners) for category and currency. |
+| **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows what category and currency to choose for the expense. |
+| **Postconditions:** | On success, new expense is added to a claim, saved category and currency choice |
+| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information, and select a category and currency from their drop-down menus. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;|
+| **Exceptions:** | N/A |
+| **Includes:** | UC 4.1 |
+| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
+
+
+| **Use Case ID:** | UC 4.1.2 |
+| --- | --- |
+| **Use Case Name:** | Automatically flag new expense item with incompleteness indicator |
+| **Relates to:** |US04.01.01, US04.02.01|
+| **Actors:** | Claimant |
+| **Goal:** | After Claimant adds new expense, a flag of incompleteness will be viewed|
+| **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen,  Claimant knows the info about the expense that they wish to add. |
+| **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows knows the info about the expense that they wish to add.  |
+| **Postconditions:** | On success, new expense is added to a claim, flag on incompleteness will show up next to the new expense added. |
+| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information, and select a category and currency from their drop-down menus. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;<br>5. New expense added shows a flag of incompleteness next to it.|
+| **Exceptions:** | N/A |
+| **Includes:** | UC 4.1 |
+| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
+
+
+| **Use Case ID:** | UC 4.2 |
 | --- | --- |
 | **Use Case Name:** | Remove expense |
 | **Relates to:** |US04.07.01|
@@ -145,13 +192,12 @@
 | **Notes and Issues:** | &nbsp; |
 
 
-
-| **Use Case ID:** | UC 4.2 |
+| **Use Case ID:** | UC 4.3 |
 | --- | --- |
 | **Use Case Name:** | Edit expense |
 | **Relates to:** |US04.05.01, US04.06.01,US05.01.01|
 | **Actors:** | Claimant |
-| **Goal:** | Claimant adds edits expense |
+| **Goal:** | Claimant edits expense |
 | **Trigger:** | Claimant clicks on the expense in the list |
 | **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change |
 | **Postconditions:** | On success, expense is edited |
@@ -160,7 +206,7 @@
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
-
+. If you break them down into smaller use cases then it is easy to have several tests each for a very specific requirement.
 
 
 | **Use Case ID:** | UC 6.0 |
