@@ -156,6 +156,7 @@
 | **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows what category and currency to choose for the expense. |
 | **Postconditions:** | On success, new expense is added to a claim, saved category and currency choice |
 | **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information, and select a category and currency from their drop-down menus. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;|
+| **Alternative Flows:** | Same as UC 4.1 |
 | **Exceptions:** | N/A |
 | **Includes:** | UC 4.1 |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
