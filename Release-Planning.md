@@ -1,7 +1,5 @@
-> Plan the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5. This plan will likely evolve and should be maintained up-to-date in your team wiki. This will be used to help track progress on completing the requirements.
-
-
 #Part 4
+Part 4 will encompass all of the core features of the app.
 
 * UC 1.0 Add Claim
 * UC 1.1 Edit Claim
@@ -14,6 +12,7 @@
 * UC 8.1 Approve Claim
 
 #Part 5
+Part 5 will add the auxiliary features of the app that are all easily added on top of the core functionality.   
 
 * UC 3.0 Rename Tags
 * UC 3.1 Remove Tags
