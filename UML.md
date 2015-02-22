@@ -1,0 +1,1 @@
+![UML Diagram](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/UML/TeamToUML.png)
