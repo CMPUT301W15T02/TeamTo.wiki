@@ -11,6 +11,19 @@
 |**Alternative Flows:**| 2a.  <br>1. Claimant presses back before entering anything &nbsp;&nbsp;   <br>2. System does not save claim and returns claimant to previous screen&nbsp;  <br>4a.<br> 1. Claimant presses back <br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed&nbsp;|
 
 
+| **Use Case ID:** | UC 1.0.1 |
+| --- | --- |
+| **Use Case Name:** |  |
+| **Relates to:** ||
+| **Actors:** | Claimant |
+| **Goal:** | Claimant adds ... |
+| **Trigger:** | Claimant clicks the ... |
+| **Preconditions:** |  |
+| **Postconditions:** |  |
+| **Normal Flow:** | 
+|**Alternative Flows:**| |
+
+
 | **Use Case ID:** | UC 1.1 |
 | --- | --- |
 | **Use Case Name:** | Remove claim |
