@@ -13,7 +13,7 @@
 
 | **Use Case ID:** |UC 1.0.1|
 | --- | --- |
-| **Use Case Name:** |  |
+| **Use Case Name:** | Add claim persistence |
 | **Relates to:** | US01.06.01 |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant adds ... |
@@ -23,9 +23,9 @@
 | **Normal Flow:** | 
 |**Alternative Flows:**| |
 
-| **Use Case ID:** |UC 1.0.1|
+| **Use Case ID:** |UC 1.0.2|
 | --- | --- |
-| **Use Case Name:** |  |
+| **Use Case Name:** | Add tags to new claim |
 | **Relates to:** | US03.01.01 |
 | **Actors:** | Claimant |
 | **Goal:** | Claimant adds ... |
