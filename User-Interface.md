@@ -2,11 +2,11 @@
   
 ![Claims List](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Claims%20List.png)
   
-![Create/Edit Claim](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Create%20or%20Edit%20Claim.pdf)
+![Create/Edit Claim](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Create%20or%20Edit%20Claim.png)
 
 ![Claim Overview](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Claim%20Overview.jpg)
   
-![Add/Edit Expense](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Add%20or%20Edit%20Expense.pdf)
+![Add/Edit Expense](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Add%20or%20Edit%20Expense.png)
 
 ![Tag Manager](https://github.com/CMPUT301W15T02/TeamTo/blob/master/doc/User%20Interface/With%20Comments/Tag%20Manager.png)
   
