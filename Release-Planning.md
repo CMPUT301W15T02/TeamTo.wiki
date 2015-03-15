@@ -51,10 +51,10 @@ As a claimant, I want an expense claim to record one or more destinations of tra
 **US01.03.01**
 As a claimant, I want to view an expense claim and its details.
 
-US01.04.01
+**US01.04.01**
 As a claimant, I want to edit an expense claim while changes are allowed.
 
-US01.05.01
+**US01.05.01**
 As a claimant, I want to delete an expense claim while changes are allowed.
 
 US01.06.01
@@ -107,8 +107,8 @@ As a claimant, I want the entry of an expense item to have minimal required navi
 
 **Expense Items / Listing**
 
-US05.01.01
-As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.
+**US05.01.01**
+As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a _photographic receipt_, and _incompleteness indicator_.
 
 **Expense Items / Receipts**
 
