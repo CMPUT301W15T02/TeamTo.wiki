@@ -22,22 +22,8 @@ Part 5 will add the auxiliary features of the app that are all easily added on t
 * UC 8.0 Return Claim
 * UC 8.1 Approve Claim
 
-#Project Problem Description
-**Warning: This is subject to change!**
 
-You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the following goals. Your design must be flexible enough to allow developers to extend or migrate it.
-
-#User's Problem Description
-
-We want a mobile application for travel expense tracking and approval.
-
-**Needs in (Partial) User Story Form**
-
-User needs are expressed in the form of partial user stories:
-As a <role>, I want <goal>.
-As a <role>, I want <goal> so that <reason>.
-
-These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.
+****Bolded items are already completed, a couple of the listing items have italics where everything is done except for parts that need functionality introduced in Part 5****
 
 **Expense Claims / Overall**
 
