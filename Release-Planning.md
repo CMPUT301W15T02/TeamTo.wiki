@@ -23,7 +23,7 @@ Part 5 will add the auxiliary features of the app that are all easily added on t
 * UC 8.1 Approve Claim
 
 
-****Bolded items are already completed, a couple of the listing items have italics where everything is done except for parts that need functionality introduced in Part 5****
+**Bolded items are already completed, a couple of the listing items have italics where everything is done except for parts that need functionality introduced in Part 5**    
 
 **Expense Claims / Overall**
 
