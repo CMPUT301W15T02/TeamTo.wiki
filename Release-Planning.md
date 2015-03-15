@@ -11,8 +11,6 @@ Part 4 will encompass all of the core features of the app.
 * UC 4.1 Remove Expense
 * UC 4.2 Edit Expense
 * UC 7.0 Submit Claim
-* UC 8.0 Return Claim
-* UC 8.1 Approve Claim
 
 #Part 5
 Part 5 will add the auxiliary features of the app that are all easily added on top of the core functionality.   
