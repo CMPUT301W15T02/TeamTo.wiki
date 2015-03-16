@@ -2,6 +2,7 @@
 Part 4 will encompass all of the core features of the app.
 
 * UC 1.0 Add Claim
+* UC 1.0.2 Add tags to claim
 * UC 1.1 Edit Claim
 * UC 1.2 Remove Claim
 * UC 3.0 Rename Tags
@@ -9,12 +10,15 @@ Part 4 will encompass all of the core features of the app.
 * UC 3.2 Create Tags
 * UC 4.0 Add Expense
 * UC 4.1 Remove Expense
+* UC 4.1.1 Selecting category and currency of expense  
+* UC 4.1.2 Automatically flag expense item with completeness indicator
 * UC 4.2 Edit Expense
 * UC 7.0 Submit Claim
 
 #Part 5
 Part 5 will add the auxiliary features of the app that are all easily added on top of the core functionality.   
-
+* UC 1.0.1 Claim Persistence  
+* UC 3.3 Quick add tag (time permitting)  
 * UC 3.4 Filter Claims by Tag
 * UC 6.0 Attach photo receipt
 * UC 6.1 View photo receipt
