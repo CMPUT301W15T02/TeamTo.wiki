@@ -16,7 +16,7 @@ Part 4 will encompass all of the core features of the app.
 * UC 7.0 Submit Claim
 
 #Part 5
-Part 5 will add the auxiliary features of the app that are all easily added on top of the core functionality.   
+Part 5 will add the networking and photo functionality as well as polishing existing features.  
 * UC 1.0.1 Claim Persistence  
 * UC 3.3 Quick add tag (time permitting)  
 * UC 3.4 Filter Claims by Tag
