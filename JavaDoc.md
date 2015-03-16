@@ -1,0 +1,1 @@
+[JavaDoc](https://raw.githubusercontent.com/CMPUT301W15T02/TeamTo/master/doc/JavaDoc/index.html)
