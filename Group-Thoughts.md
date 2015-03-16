@@ -2,8 +2,8 @@
 * **Claims:**    
 -Need to check start date <= end date  
 **Comment:** So what exactly were you thinking? For example if they change the end date to before the start date do we just start adjusting the start date or do we just not make the changes?  
--Can add expenses to a submitted claim **Fixing currently**    
--Should be able to create a new tag when initially making a claim instead of just from "manage tags" option in first activity? 
+-Can add expenses to a submitted claim **Fixed**  
+-Should be able to create a new tag when initially making a claim instead of just from "manage tags" option in first activity?   
 **Answer:** the way the dialog is set up is with a fixed array so it doesn't support adding on the fly. While it is something we could do it is not in the specifications so I just dropped it.
 
 * **Expenses:**    
