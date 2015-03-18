@@ -1,7 +1,4 @@
 ## **Currently:**
-* **Claims:**    
--Should be able to create a new tag when initially making a claim instead of just from "manage tags" option in first activity?   
-**Answer:** the way the dialog is set up is with a fixed array so it doesn't support adding on the fly. While it is something we could do it is not in the specifications so I just dropped it.
 
 * **Expenses:**    
 -Need to check start date of claim <= expense date <= end date of claim    
