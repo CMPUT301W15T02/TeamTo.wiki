@@ -16,6 +16,27 @@ Part 4 will encompass all of the core features of the app.
 * UC 7.0 Submit Claim
 
 #Part 5
+
+NEW REQUIREMENTS:
+- Please document 1 NEW requirement cluster (use-cases, OOA, OOD) and implement that requirement cluster.     ALL PRIOR REQUIREMENTS MUST BE ADDRESSED.
+  Implement and document 1 new requirement cluster (group of requirements)!
+
+- Provide the updated textual use cases and user stories for the application.
+
+- Document the behavior of your design for a non-trivial scenario using a UML sequence diagram (e.g., something involving undo/redo and updating of multiple views). The diagrams must be embedded as images in your team wiki.
+
+- Refactoring: Run the JDeodorant tool for suggesting potential refactorings in your design. Consider Implementing the refactorings (as deemed reasonable), and describe some of the refactorings (done and not done) in a separate page in your team wiki. At least 1 reasonable paragraph must be provided on the wiki
+
+- Power Use Estimation:  Try to estimate the power use of your application using the green advisor tool provided in the labs. Describe the output of the tool 1 reasonable paragraph provided on the wiki. The tool database and the the reports it generate should be committed to your git repo.
+
+- Demo Presentation: Provide an engaging live demo. Do not play your demo video with audio. If it has audio, talk over it. Make sure your presentation is LIVE.
+
+- Bonus: Video Demo: Upload a video demo of your application to youtube or another video sharing site (or your own hosting) and embed or link to it from the front page of your wiki. This video is meant to promote your application. Max: 5 minutes
+
+**The evaluation of this project part will also include a component called "relative quality". This is used to differentiate projects that meet the minimum from projects that go "the extra mile".**
+
+
+
 Part 5 will add the networking, photo functionality, and approver functionality as well as polishing existing features.  
 * UC 1.0.1 Claim Persistence  
 * UC 3.3 Quick add tag (time permitting)  
