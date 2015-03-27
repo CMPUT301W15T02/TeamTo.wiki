@@ -67,7 +67,7 @@ As a claimant, I want to edit an expense claim while changes are allowed.
 **US01.05.01**
 As a claimant, I want to delete an expense claim while changes are allowed.
 
-US01.06.01
+**US01.06.01**
 As a claimant, I want entered information to be remembered, so that I do not lose data.
 
 **Expense Claims / Listing**
@@ -86,7 +86,7 @@ As a claimant, I want to give an expense claim one or more alphanumeric tags, so
 **US03.02.01**
 As a claimant, I want to manage my personal use of tags by listing the available tags, adding a tag, renaming a tag, and deleting a tag.
 
-US03.03.01
+**US03.03.01**
 As a claimant, I want to filter the list of expense claims by tags, to show only those claims that have at least one tag matching any of a given set of one or more filter tags.
 
 **Expense Items / Overall**
@@ -118,7 +118,7 @@ As a claimant, I want the entry of an expense item to have minimal required navi
 **Expense Items / Listing**
 
 **US05.01.01**
-As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a _photographic receipt_, and _incompleteness indicator_.
+As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a _photographic receipt_, and incompleteness indicator.
 
 **Expense Items / Receipts**
 
@@ -153,10 +153,10 @@ As a claimant, I want to see the name of the approver and any comment(s) from th
 
 **Expense Claims / Approval**
 
-US08.01.01
+**US08.01.01**
 As an approver, I want to view a list of all the expense claims that were submitted for approval, which have their claim status as submitted, showing for each claim: the claimant name, the starting date of travel, the destination(s) of travel, the claim status, total currency amounts, and any approver name.
 
-US08.02.01
+**US08.02.01**
 As an approver, I want the list of submitted expense claims to be sorted by starting date of travel, in order from oldest to most recent, so that older claims are considered first.
 
 US08.03.01
