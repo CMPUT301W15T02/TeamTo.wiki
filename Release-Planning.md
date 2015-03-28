@@ -142,13 +142,13 @@ As a claimant, I want to submit an expense claim for approval, denoting the clai
 **US07.02.01**
 As a claimant, I want a visual warning when trying to submit an expense claim when there are fields with missing values or there are any incompleteness indicators on the expense items.
 
-US07.03.01
+**US07.03.01**
 As a claimant, I want a submitted expense claim that was not approved to be denoted by a claim status of returned, with further changes allowed by me to the claim information.
 
-US07.04.01
+**US07.04.01**
 As a claimant, I want a submitted expense claim that was approved to be denoted by a claim status of approved, with no further changes allowed by me to the claim information (except the tags).
 
-US07.05.01
+**US07.05.01**
 As a claimant, I want to see the name of the approver and any comment(s) from the approver on a returned or approved claim.
 
 **Expense Claims / Approval**
@@ -159,25 +159,25 @@ As an approver, I want to view a list of all the expense claims that were submit
 **US08.02.01**
 As an approver, I want the list of submitted expense claims to be sorted by starting date of travel, in order from oldest to most recent, so that older claims are considered first.
 
-US08.03.01
+**US08.03.01**
 As an approver, I want to view all the details of a submitted expense claim.
 
-US08.04.01
+**US08.04.01**
 As an approver, I want to list all the expense items for a submitted claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, and whether there is a photographic receipt.
 
 US08.05.01
 As an approver, I want to view any attached photographic receipt for an expense item.
 
-US08.06.01
+**US08.06.01**
 As an approver, I want to add a comment to a submitted expense claim, so that I can explain why the claim was returned or provide accounting details for a payment.
 
-US08.07.01
+**US08.07.01**
 As an approver, I want to return a submitted expense claim that was not approved, denoting the claim status as returned and setting my name as the approver for the expense claim.
 
-US08.08.01
+**US08.08.01**
 As an approver, I want to approve a submitted expense claim that was approved, denoting the claim status as approved and setting my name as the approver for the expense claim.
 
 **Expense Claims / Offline**
 
-US09.01.01
+**US09.01.01**
 As a claimant, I want to make and work on expense claims and items while offline, and push application and expense information online once I get connectivity.
