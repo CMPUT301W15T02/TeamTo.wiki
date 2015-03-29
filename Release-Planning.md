@@ -122,10 +122,10 @@ As a claimant, I want to list all the expense items for a claim, in order of ent
 
 **Expense Items / Receipts**
 
-US06.01.01
+**US06.01.01**
 As a claimant, I want to optionally take a single photograph of a receipt and attach the photograph to an editable expense item, so that there is supporting documentation for the expense item in case the physical receipt is lost.
 
-US06.02.01
+**US06.02.01**
 As a claimant, I want to view any attached photographic receipt for an expense item.
 
 US06.03.01
