@@ -51,7 +51,7 @@
 
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
-| ** MIGHT NEED TO INCORPORATE GEOLOCATION CHANGE OF DESTINATION AS AN ALTERNATIVE FLOW / ANOTHER U.C. ** |
+| ** MIGHT NEED TO INCORPORATE GEOLOCATION CHANGE OF DESTINATION AS AN ALTERNATIVE FLOW OR ANOTHER U.C. ** |
 | **Use Case Name:** | Edit claim |
 | **Relates to:** |US01.04.01, US02.02.01, US03.01.01, US07.03.01,US07.04.01,US07.05.01|
 | **Actors:** | Claimant |
@@ -65,6 +65,7 @@
 | **Includes:** | N/A |
 | **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a |
 
+
 | **Use Case ID:** | UC 3.0 |
 | --- | --- |
 | **Use Case Name:** | Rename tags |
@@ -76,7 +77,7 @@
 | **Postconditions:** | On success, all claims associated with the given edited tags have been updated to reflect new tag |
 | **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings   <br>2. System changes to an edit tag activity  <br>3. Claimant clicks on the tag that they wish to edit  <br>4. System allows user to make changes to tag5. Claimant clicks back6. System updates tags |
 
-&nbsp;
+
 
 
 | **Use Case ID:** | UC 3.1 |
