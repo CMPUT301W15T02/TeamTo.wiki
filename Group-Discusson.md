@@ -10,3 +10,5 @@
  
 5) Approver adding a mandatory comment to a submitted claim (only 1 approver per claim)
 
+- Need to update UML with geolocation stuff, note any other changes (not until everything is done).  
+- Start making the UI look a little nicer - adding colours and all that.
