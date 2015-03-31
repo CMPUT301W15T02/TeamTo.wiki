@@ -179,7 +179,7 @@ As an approver, I want to view all the details of a submitted expense claim.
 **US08.04.01**
 As an approver, I want to list all the expense items for a submitted claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, and whether there is a photographic receipt.
 
-US08.05.01
+**US08.05.01**
 As an approver, I want to view any attached photographic receipt for an expense item.
 
 **US08.06.01**
