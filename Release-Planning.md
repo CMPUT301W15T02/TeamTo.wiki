@@ -70,6 +70,10 @@ As a claimant, I want to delete an expense claim while changes are allowed.
 **US01.06.01**
 As a claimant, I want entered information to be remembered, so that I do not lose data.
 
+US01.07.01 added 2015-03-23
+As a claimant, I want to attach a geolocation to a destination.  
+
+
 **Expense Claims / Listing**
 
 **US02.01.01**
@@ -77,6 +81,12 @@ As a claimant, I want to list all my expense claims, showing for each claim: the
 
 **US02.02.01**
 As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.
+
+
+US02.03.01 added 2015-03-23
+As a claimant, I want the list of expense claims to have each claim color code by the distance of its first destination geolocation to my home geolocation, so that claims for distant travel can be distinguished from claims for nearby travel.
+    
+
 
 **Expense Claims / Tags**
 
@@ -115,10 +125,14 @@ As a claimant, I want to delete an expense item while changes are allowed.
 **US04.08.01**
 As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface.
 
+US04.09.01 added 2015-03-23
+As a claimant, I want to optionally attach a geolocation to an editable expense item, so I can record where an expense was incurred.  
+
+
 **Expense Items / Listing**
 
-**US05.01.01**
-As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, and incompleteness indicator.
+**US05.01.01**  updated 2015-03-23
+As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, _whether there is an attached geolocation_, and incompleteness indicator.
 
 **Expense Items / Receipts**
 
@@ -128,11 +142,11 @@ As a claimant, I want to optionally take a single photograph of a receipt and at
 **US06.02.01**
 As a claimant, I want to view any attached photographic receipt for an expense item.
 
-US06.03.01
+**US06.03.01**
 As a claimant, I want to delete any attached photographic receipt on an editable expense item, so that unclear images can be re-taken.
 
-US06.04.01
-As a sysadmin, I want each receipt image file to be under 65536 bytes in size.
+**US06.04.01**
+As a sysadmin, I want each receipt image file to be under _65536_ bytes in size.
 
 **Expense Claims / Statuses**
 
@@ -181,3 +195,14 @@ As an approver, I want to approve a submitted expense claim that was approved, d
 
 **US09.01.01**
 As a claimant, I want to make and work on expense claims and items while offline, and push application and expense information online once I get connectivity.
+
+**Geolocation**
+
+US10.01.01 added 2015-03-23
+As a claimant, I want to set my home geolocation.
+
+US10.02.01 added 2015-03-23
+As a claimant, I want to specify a geolocation assisted by my mobile device (e.g., GPS) or manually using a map.
+
+US10.03.01 added 2015-03-23
+As a claimant, I want to view any set or attached geolocation using a map.
