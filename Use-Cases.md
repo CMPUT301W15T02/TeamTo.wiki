@@ -198,7 +198,7 @@
 
 | **Use Case ID:** | UC 4.1.2 |
 | --- | --- |
-| **Use Case Name:** | Automatically flag new expense item with incompleteness indicator |
+| **Use Case Name:** | Flag new expense item with incompleteness indicator |
 | **Relates to:** |US04.01.01, US04.02.01|
 | **Actors:** | Claimant |
 | **Goal:** | After Claimant adds new expense, a flag of incompleteness will be viewed|
@@ -221,8 +221,8 @@
 | **Trigger:** | Claimant long clicks on expense in list |
 | **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change. |
 | **Postconditions:** | On success, expense is removed |
-| **Normal Flow:** | 1. Claimant long clicks on the expense in the list&nbsp;<br>2. System prompts claimant whether they wish to delete their expense&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes the expense and updates the view&nbsp;|
-| **Alternative Flows:** | 3a.<br>1. Claimant selects cancel&nbsp;<br>2. System does not delete expense&nbsp;|
+| **Normal Flow:** | 1. Claimant long clicks on the expense in the list&nbsp;<br>2. System prompts claimant whether they wish to delete their expense&nbsp;<br>3. Claimant selects "Yes"&nbsp;<br>4. System deletes the expense and updates the view&nbsp;|
+| **Alternative Flows:** | 3a.<br>1. Claimant selects "No"&nbsp;<br>2. System does not delete expense&nbsp;|
 | **Exceptions:** | If claim is already approved, then existing expenses cannot be deleted. |
 | **Includes:** | N/A |
 | **Notes and Issues:** | &nbsp; |
@@ -250,12 +250,12 @@
 | **Relates to:** |US06.01.01,US06.04.01|
 | **Actors:** | Claimant |
 | **Goal:** | Photo of receipt attached to an expense |
-| **Trigger:** | Claimant clicks the photo icon in expense view |
+| **Trigger:** | Claimant clicks the photo icon in create/edit expense view |
 | **Preconditions:** | Claim is editable, claimant has a camera or has the picture in local memory |
 | **Postconditions:** | On success, a photo is attached to the associated expense |
-| **Normal Flow:** | 1. Claimant clicks photo icon&nbsp;<br>2. System prompts user to take a photo or choose a photo from memory&nbsp<br>3. Claimant clicks on "take photo&nbsp;<br>4. System launches camera app&nbsp;<br>5. Claimant takes photo&nbsp;<br>6. Claimant accepts the photo&nbsp;<br>7. System attaches photo to expense and shows a preview on the button&nbsp;|
-| **Alternative Flows:** | 3b. The photo has already been taken<br> 1. Claimant clicks on choose from memory&nbsp; <br>2. System takes user to gallery app&nbsp;<br>3. Claimant selects photo from selection&nbsp;<br>4. Continue from 6)&nbsp;<br>4b. The claimant cancels<br>1. Claimant presses back or cancel&nbsp;<br>2. System does not update button or attach photo&nbsp;|
-| **Exceptions:** | If photo is too large it should be compressed |
+| **Normal Flow:** | 1. Claimant clicks "Attach Receipt" button&nbsp;<br>2. Claimant clicks on "Take photo"&nbsp;<br>3. System launches camera app&nbsp;<br>4. Claimant takes photo&nbsp;<br>5. Claimant accepts the photo&nbsp;<br>6. System attaches photo to expense&nbsp;|
+| **Alternative Flows:** | 3b. The photo has already been taken<br> 1. Claimant clicks "View Receipt"&nbsp; <br>2. System takes user to gallery app&nbsp;<br>3. Claimant can view photo&nbsp;<br>4b. The claimant cancels<br>1. Claimant presses back or cancel&nbsp;<br>2. System does not update button or attach photo&nbsp;|
+| **Exceptions:** | If photo is too large it's automatically compressed |
 | **Includes:** | N/A |
 | **Notes and Issues:** | &nbsp; |
 
