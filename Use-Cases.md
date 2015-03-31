@@ -1,4 +1,5 @@
 | **Use Case ID:** | UC 1.0 |
+| **NEED TO EDIT WHEN GEOLOCATION USED AS A PART OF DESTINATION** |
 | --- | --- |
 | **Use Case Name:** | Add claim |
 | **Relates to:** |US01.01.01, US01.02.01, US01.03.01|
@@ -21,18 +22,18 @@
 | **Preconditions:** | Claimant has entered necessary information for their new claim |
 | **Postconditions:** | On success, new claim has been created with all of the inputted information and is listed in the claims list sorted by start date |
 | **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save&nbsp; <br> 5. System sorts claims&nbsp; <br> 6. System takes user to overview screen&nbsp;
-|**Alternative Flows:**| 4a.<br> 1. Claimant presses back <br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed&nbsp; |
+|**Alternative Flows:**| 4a.<br> 1. Claimant presses back after entering any information&nbsp;<br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed&nbsp; |
 
 | **Use Case ID:** |UC 1.0.2|
 | --- | --- |
 | **Use Case Name:** | Add tags to new claim |
 | **Relates to:** | US03.01.01 |
 | **Actors:** | Claimant |
-| **Goal:** | Claimant adds initial tags to new claim |
+| **Goal:** | Claimant adds initial (new) tags to new claim |
 | **Trigger:** | Claimant clicks the add tag button on the create claim page |
 | **Preconditions:** | Claimant has entered necessary information for their new claim |
 | **Postconditions:** | On success, new claim has been created with all of the inputted tags and is listed in the claims list sorted by start date |
-| **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information including tags&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save&nbsp; <br> 5. System sorts claims&nbsp; <br> 6. System takes user to overview screen&nbsp;
+| **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information including tags&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save&nbsp; <br> 5. System sorts claims&nbsp; <br> 6. System takes claimant back to their claim list screen&nbsp;
 |**Alternative Flows:**| 4a.<br> 1. Claimant presses back <br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed with inputted tags&nbsp; |
 
 
@@ -45,12 +46,12 @@
 | **Trigger:** | Claimant long clicks a claim in the list |
 | **Preconditions:** | Claimant knows the claim that they wish to delete and there is at least one claim listed |
 | **Postconditions:** | On success, the claim that was long pressed is removed |
-| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp; <br>2. System prompts claimant if they wish to delete, edit or cancel&nbsp; <br>3. Claimant selects delete&nbsp;  <br>4. System deletes claim &nbsp;  <br>5. System sorts claims&nbsp;  <br>6. System presents new sorted list&nbsp;|
-| **Alternative Flows:** | 3a.<br>1. Claimant selects cancel&nbsp;<br>2. System does not delete the claim&nbsp;|
+| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp; <br>2. System prompts claimant if they wish to edit or delete&nbsp; <br>3. Claimant selects delete&nbsp;  <br>4. System deletes claim &nbsp;  <br>5. System sorts claims&nbsp;  <br>6. System presents new sorted list&nbsp;|
 
 
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
+| ** MIGHT NEED TO INCORPORATE GEOLOCATION CHANGE OF DESTINATION AS AN ALTERNATIVE FLOW / ANOTHER U.C. ** |
 | **Use Case Name:** | Edit claim |
 | **Relates to:** |US01.04.01, US02.02.01, US03.01.01, US07.03.01,US07.04.01,US07.05.01|
 | **Actors:** | Claimant |
@@ -58,8 +59,8 @@
 | **Trigger:** | Claimant long clicks a claim in the list |
 | **Preconditions:** | Claimant knows the claim they want to edit and the fields they will change |
 | **Postconditions:** | On success, existing claim is edited to reflect the new information that the user has entered |
-| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp;<br>2. System prompts claimant to edit, delete, or cancel&nbsp;<br>3. Claimant selects edit&nbsp;<br>4. System shows edit screen&nbsp;<br>5. Claimant edits the fields that need updating&nbsp;<br>6. Claimant hits save in the action bar&nbsp;<br>7. System sorts claims by start date&nbsp;<br>7. System shows overview screen of the claim&nbsp;|
-| **Alternative Flows:** | 2a.<br>1. Claimant hits cancel&nbsp;<br>2. System does not do anything&nbsp;<br>5a<br>In step 5 of the normal flow if the Claimant hits back before changing anything<br>1. System does not save edits&nbsp;<br>2. System returns to previous screen with claim unchanged&nbsp;<br>6a. In step 6 of the normal flow if the Claimant hits back after changing things<br>1. System does save edits&nbsp;<br>2. System returns to previous screen with claim changed&nbsp;|
+| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp;<br>2. System prompts claimant to edit or delete&nbsp;<br>3. Claimant selects edit&nbsp;<br>4. System shows edit screen&nbsp;<br>5. Claimant edits the fields that need updating&nbsp;<br>6. Claimant hits save in the action bar&nbsp;<br>7. System sorts claims by start date&nbsp;<br>7. System shows overview screen of the claim&nbsp;|
+| **Alternative Flows:** | 2a.<br>1. Claimant hits cancel&nbsp;<br>2. System does not do anything&nbsp;<br>5a<br>In step 5 of the normal flow when claimant hits back before changing anything<br>1. System does not save changes&nbsp;<br>2. System returns to previous screen with claim unchanged&nbsp;<br>6a. In step 6 of the normal flow when claimant hits back after changing information<br>1. System saves changes&nbsp;<br>2. System returns to previous screen with updated&nbsp;|
 | **Exceptions:** | If claim is submitted or approved and user attempts to make any changes other than tags show a toast indicating it is locked |
 | **Includes:** | N/A |
 | **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a |
