@@ -172,11 +172,11 @@
 | **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen |
 | **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows the info about the expense that they wish to add. |
 | **Postconditions:** | On success, new expense is added to a claim |
-| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter the required information&nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;|
-| **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System does not save expense and returns to claim overview&nbsp;<br>4a. In step 4 of the normal flow if the claimant presses back <br>1. System saves the expense&nbsp;<br>2. System returns to previous screen with new expense added&nbsp;|
+| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter the required information&nbsp;<br>3. System validates that the necessary information has been entered (Photo Receipt is optional)&nbsp;<br>4. Claimant presses save and is taken back to claim overview&nbsp;|
+| **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System saves new, empty expense and returns to claim overview&nbsp;<br>4a. In step 4 of the normal flow if the claimant presses back <br>1. System saves the expense&nbsp;<br>2. System returns to previous screen with new expense added&nbsp;|
 | **Exceptions:** | If claim is already approved, then new expenses cannot be added. |
 | **Includes:** | N/A |
-| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
+| **Notes and Issues:** | Don't know yet whether or not empty new claim should be automatically saved. |
 
 
 
@@ -192,8 +192,8 @@
 | **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information, and select a category and currency from their drop-down menus. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;|
 | **Alternative Flows:** | Same as UC 4.1 |
 | **Exceptions:** | N/A |
-| **Includes:** | UC 4.1 |
-| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
+| **Includes:** | UC 4.1 |  
+
 
 
 | **Use Case ID:** | UC 4.1.2 |
@@ -205,7 +205,8 @@
 | **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen,  Claimant knows the info about the expense that they wish to add. |
 | **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows knows the info about the expense that they wish to add.  |
 | **Postconditions:** | On success, new expense is added to a claim, flag on incompleteness will show up next to the new expense added. |
-| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant presses save and is taken to an overview of the claim&nbsp;<br>5. New expense added shows a flag of incompleteness next to it.|
+| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant fills in check box if expense is complete for self-reference&nbsp;<br>5. Claimant presses save and is taken to an overview of the claim&nbsp;<br>5. New expense added shows "Complete" next to it.  |
+| **Alternative Flow:** | 4a. Claimant does not fill in completeness check box for self-reminder.&nbsp;<br>5. Claimant presses save and is taken to an overview of the claim&nbsp;<br>5. New expense added shows "Incomplete" next to it.  |
 | **Exceptions:** | N/A |
 | **Includes:** | UC 4.1 |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
