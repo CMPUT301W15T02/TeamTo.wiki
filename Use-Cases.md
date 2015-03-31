@@ -24,6 +24,7 @@
 | **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save&nbsp; <br> 5. System sorts claims&nbsp; <br> 6. System takes user to overview screen&nbsp;
 |**Alternative Flows:**| 4a.<br> 1. Claimant presses back after entering any information&nbsp;<br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed&nbsp; |
 
+
 | **Use Case ID:** |UC 1.0.2|
 | --- | --- |
 | **Use Case Name:** | Add tags to new claim |
@@ -34,7 +35,8 @@
 | **Preconditions:** | Claimant has entered necessary information for their new claim |
 | **Postconditions:** | On success, new claim has been created with all of the inputted tags and is listed in the claims list sorted by start date |
 | **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information including tags&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save&nbsp; <br> 5. System sorts claims&nbsp; <br> 6. System takes claimant back to their claim list screen&nbsp;
-|**Alternative Flows:**| 4a.<br> 1. Claimant presses back <br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed with inputted tags&nbsp; |
+|**Alternative Flows:**| 4a.<br> 1. Claimant presses back <br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed with inputted tags&nbsp;  |
+
 
 
 | **Use Case ID:** | UC 1.1 |
@@ -46,7 +48,8 @@
 | **Trigger:** | Claimant long clicks a claim in the list |
 | **Preconditions:** | Claimant knows the claim that they wish to delete and there is at least one claim listed |
 | **Postconditions:** | On success, the claim that was long pressed is removed |
-| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp; <br>2. System prompts claimant if they wish to edit or delete&nbsp; <br>3. Claimant selects delete&nbsp;  <br>4. System deletes claim &nbsp;  <br>5. System sorts claims&nbsp;  <br>6. System presents new sorted list&nbsp;|
+| **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp; <br>2. System prompts claimant if they wish to edit or delete&nbsp; <br>3. Claimant selects delete&nbsp;  <br>4. System deletes claim &nbsp;  <br>5. System sorts claims&nbsp;  <br>6. System presents new sorted list&nbsp;  |  
+
 
 
 | **Use Case ID:** | UC 1.2 |
@@ -63,7 +66,8 @@
 | **Alternative Flows:** | 2a.<br>1. Claimant hits cancel&nbsp;<br>2. System does not do anything&nbsp;<br>5a<br>In step 5 of the normal flow when claimant hits back before changing anything<br>1. System does not save changes&nbsp;<br>2. System returns to previous screen with claim unchanged&nbsp;<br>6a. In step 6 of the normal flow when claimant hits back after changing information<br>1. System saves changes&nbsp;<br>2. System returns to previous screen with updated&nbsp;|
 | **Exceptions:** | If claim is submitted or approved and user attempts to make any changes other than tags show a toast indicating it is locked |
 | **Includes:** | N/A |
-| **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a |
+| **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a  |
+
 
 
 | **Use Case ID:** | UC 3.0 |
@@ -93,7 +97,8 @@
 | **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System simply returns to previous screen&nbsp;<br>5a.<br>1. Claimant presses back or cancel &nbsp;&nbsp;<br>2. System does not delete tag&nbsp;|
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
-| **Notes and Issues:** | &nbsp; |
+| **Notes and Issues:** | &nbsp;  |  
+
 
 
 | **Use Case ID:** | UC 3.2 |
@@ -102,11 +107,11 @@
 | **Relates to:** |US03.02.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant creates new tags |
-| **Trigger:** | Claimant clicks the edit/delete claims button in the settings menu |
+| **Trigger:** | Claimant selects "Manage Tags" option in the Settings menu |
 | **Preconditions:** | Claimant knows the tags they wish to add |
 | **Postconditions:** | On success, new tag choices will appear |
-| **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings&nbsp;<br>2. System changes to an edit tag activity&nbsp;<br>3. Claimant clicks the add tag button&nbsp;<br>4. System prompts user to add a tag&nbsp;<br>5. Claimant enters the name of the new tag&nbsp;<br>6. System adds tag to the list of tags&nbsp;|
-| **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;  <br>2. System simply returns to previous screen&nbsp;<br>  5a.<br>1. Claimant presses back before entering anything &nbsp;  <br>2. System does not save new tag&nbsp;|
+| **Normal Flow:** | 1. Claimant selects "Manage Tags" option in the Settings menu&nbsp;<br>2. System changes to a Tag Manager activity&nbsp;<br>3. Claimant clicks the "add tag" button&nbsp;<br>4. System prompts user to add a tag&nbsp;<br>5. Claimant enters the name of the new tag&nbsp;<br>6. System adds tag to the list of tags&nbsp;|
+| **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;  <br>2. System returns to previous screen&nbsp;<br>  5a.<br>1. Claimant presses back before entering anything &nbsp;  <br>2. System does not save new tag&nbsp;|
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
 | **Notes and Issues:** | &nbsp; |
@@ -115,18 +120,20 @@
 
 | **Use Case ID:** | UC 3.3 |
 | --- | --- |
+| **WE DON'T HAVE THIS FUNCTIONALITY...** |
 | **Use Case Name:** | Quick add tag |
 | **Relates to:** |US03.02.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant creates a new tag |
 | **Trigger:** | Claimant clicks on the tags in the edit/create claim view |
-| **Preconditions:** | Claimant knows the tags they wish to add |
+| **Preconditions:** | Claimant knows the tag(s) they wish to add |
 | **Postconditions:** | On success, a new tag is created that the claimant can use |
-| **Normal Flow:** | 1. Claimant clicks on the edit text box at bottom of dialog&nbsp;<br>2. Claimant types in new tag&nbsp;<br>3. Claimant presses add button&nbsp;<br>4. System adds the tag to the available list&nbsp;<br>5. Claimant selects tag&nbsp;<br>6. Claimant hits back&nbsp;<br>7. System adds tag to claim&nbsp;|
+| **Normal Flow:** | 1. Claimant clicks on the edit text box at bottom of dialog&nbsp;<br>2. Claimant types in new tag&nbsp;<br>3. Claimant presses "Add" button&nbsp;<br>4. System adds the tag to the available list&nbsp;<br>5. Claimant selects tag&nbsp;<br>6. Claimant hits back&nbsp;<br>7. System adds tag to claim&nbsp;|
 | **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System simply returns to previous screen&nbsp;|
 | **Exceptions:** | N/A |
 | **Includes:** | UC 1.1 |
-| **Notes and Issues:** | &nbsp; |
+| **Notes and Issues:** | &nbsp; |  
+
 
 | **Use Case ID:** | UC 3.4 |
 | --- | --- |
@@ -152,8 +159,8 @@
 | **Normal Flow:** | 1. Claimant clicks on a claim in the claim list view. &nbsp;<br>2. System find corresponding list of expenses. &nbsp;<br>3. Claimant is taken to an overview of the claim and its expenses. &nbsp;|
 | **Alternative Flows:** | N/A |
 | **Exceptions:** | N/A |
-| **Includes:** | N/A |
-| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
+| **Includes:** | Applies to claims that are either in progress, submitted, approved, or returned |  
+
 
 
 | **Use Case ID:** | UC 4.1 |
