@@ -79,7 +79,7 @@
 | **Trigger:** | Claimant clicks the edit/delete tags button in the settings menu |
 | **Preconditions:** | Claimant knows the tags they wish to rename |
 | **Postconditions:** | On success, all claims associated with the given edited tags have been updated to reflect new tag |
-| **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings   <br>2. System changes to an edit tag activity  <br>3. Claimant clicks on the tag that they wish to edit  <br>4. System allows user to make changes to tag5. Claimant clicks back6. System updates tags |
+| **Normal Flow:** | 1. Claimant clicks edit/delete claims button in settings   <br>2. System changes to an edit tag activity  <br>3. Claimant clicks on the tag that they wish to edit  <br>4. System allows user to make changes to tag   <br>5. Claimant clicks back6. System updates tags |
 
 
 
@@ -205,8 +205,8 @@
 | **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen,  Claimant knows the info about the expense that they wish to add. |
 | **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows knows the info about the expense that they wish to add.  |
 | **Postconditions:** | On success, new expense is added to a claim, flag on incompleteness will show up next to the new expense added. |
-| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant fills in check box if expense is complete for self-reference&nbsp;<br>5. Claimant presses save and is taken to an overview of the claim&nbsp;<br>5. New expense added shows "Complete" next to it.  |
-| **Alternative Flow:** | 4a. Claimant does not fill in completeness check box for self-reminder.&nbsp;<br>5. Claimant presses save and is taken to an overview of the claim&nbsp;<br>5. New expense added shows "Incomplete" next to it.  |
+| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant fills in check box if expense is complete for self-reference&nbsp;<br>5. Claimant presses save and is taken to an overview of the claim&nbsp;<br>6. New expense added shows "Complete" next to it.  |
+| **Alternative Flow:** | 4a. Claimant does not fill in completeness check box for self-reminder.&nbsp;<br>5. Claimant presses save and is taken to an overview of the claim&nbsp;<br>6. New expense added shows "Incomplete" next to it.  |
 | **Exceptions:** | N/A |
 | **Includes:** | UC 4.1 |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
@@ -238,7 +238,7 @@
 | **Preconditions:** | Claim is either "in progress" or "submitted". Claimant knows the information they wish to change |
 | **Postconditions:** | On success, expense is edited |
 | **Normal Flow:** | 1. Claimant clicks on the expense in the list&nbsp;<br>2. Claimant edits the various fields&nbsp;<br>3. Claimant presses save and is taken to an overview of the claim&nbsp;|
-| **Alternative Flows:** | 3a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System does not edit expense and returns to claim overview&nbsp;|
+| **Alternative Flows:** | 3a.<br>1. Claimant presses back before entering anything &nbsp;<br>2. System does not edit expense and returns to claim overview&nbsp;|
 | **Exceptions:** | If claim is already approved, then existing expenses cannot be edited. |
 | **Includes:** | N/A |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
@@ -287,7 +287,7 @@
 | **Trigger:** | Claimant long clicks the photo icon |
 | **Preconditions:** | Claimant has attached a picture to the expense |
 | **Postconditions:** | N/A |
-| **Normal Flow:** | 1. Claimant long clicks photo icon&nbsp;<br>2. System prompts user to confirm deletion of photo&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes photo&nbsp;|
+| **Normal Flow:** | 1. Claimant clicks on "View reciept"&nbsp;<br>2. Dialog pops up&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes photo&nbsp;|
 | **Alternative Flows:** | N/A |
 | **Exceptions:** | N/A |
 | **Includes:** | N/A |
