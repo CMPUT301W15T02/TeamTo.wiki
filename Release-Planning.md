@@ -27,6 +27,13 @@ Part 5 will add the networking, photo functionality, and approver functionality 
 * UC 8.0 Return Claim
 * UC 8.1 Approve Claim
 
+#Future
+Future Release Plan
+* Push notifications for approved/returned claims
+* Monthly/Yearly Email Summaries
+* Configurable approver options
+* Username/Password to ensure security
+
 
 **Bolded items are already completed, a couple of the listing items have italics where everything is done except for parts that need functionality introduced in Part 5**    
 
