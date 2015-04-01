@@ -12,3 +12,15 @@
 
 - Need to update UML with geolocation stuff, note any other changes (not until everything is done).  
 - Start making the UI look a little nicer - adding colours and all that.
+
+
+
+**What people are doing**
+
+Kyle and Raman are going to try to complete the requirements by Friday
+Michael will work on sequence diagram and update wiki stuff, including use cases
+Raman, Christine will meet up on Friday to try to start UI stuff if Adam fixes the icon, else try out green advisor, and look at test cases.
+
+Saturday: 
+
+Sunday and Monday everyone meeting up for video prep.
