@@ -26,6 +26,6 @@ Michael will work on sequence diagram and update wiki stuff, including use cases
 Raman, Christine will meet up on Friday to try to start UI stuff if Adam fixes the icon, else try out green advisor, and look at test cases.
 
 
-Saturday: 
+Saturday: Start video earlier!!!!!!!!
 
 Sunday and Monday everyone meeting up for video prep.
