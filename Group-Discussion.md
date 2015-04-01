@@ -17,9 +17,12 @@
 
 **What people are doing**
 
-Kyle and Raman are going to try to complete the requirements by Friday
-Michael will work on sequence diagram and update wiki stuff, including use cases
+Kyle and Raman are going to try to complete the requirements by Friday  (geolocation suff)
+
+Michael will work on sequence diagram and update wiki stuff, including use cases  
+
 Raman, Christine will meet up on Friday to try to start UI stuff if Adam fixes the icon, else try out green advisor, and look at test cases.
+
 
 Saturday: 
 
