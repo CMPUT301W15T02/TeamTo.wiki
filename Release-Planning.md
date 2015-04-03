@@ -69,7 +69,7 @@ As a claimant, I want to list all my expense claims, showing for each claim: the
 As a claimant, I want the list of expense claims to be sorted by starting date of travel, in order from most recent to oldest, so that ongoing or recent travel expenses are quickly accessible.
 
 
-US02.03.01 added 2015-03-23  
+**US02.03.01** added 2015-03-23  
 As a claimant, I want the list of expense claims to have each claim color code by the distance of its first destination geolocation to my home geolocation, so that claims for distant travel can be distinguished from claims for nearby travel.
     
 
@@ -111,14 +111,14 @@ As a claimant, I want to delete an expense item while changes are allowed.
 **US04.08.01**
 As a claimant, I want the entry of an expense item to have minimal required navigation in the user interface.
 
-US04.09.01 added 2015-03-23  
+**US04.09.01** added 2015-03-23  
 As a claimant, I want to optionally attach a geolocation to an editable expense item, so I can record where an expense was incurred.  
 
 
 **Expense Items / Listing**
 
 **US05.01.01**  updated 2015-03-23  
-As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, _whether there is an attached geolocation_, and incompleteness indicator.
+As a claimant, I want to list all the expense items for a claim, in order of entry, showing for each expense item: the date the expense was incurred, the category, the textual description, amount spent, unit of currency, whether there is a photographic receipt, whether there is an attached geolocation, and incompleteness indicator.
 
 **Expense Items / Receipts**
 
