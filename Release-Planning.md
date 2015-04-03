@@ -56,7 +56,7 @@ As a claimant, I want to delete an expense claim while changes are allowed.
 **US01.06.01**
 As a claimant, I want entered information to be remembered, so that I do not lose data.
 
-US01.07.01 added 2015-03-23  
+**US01.07.01** added 2015-03-23  
 As a claimant, I want to attach a geolocation to a destination.  
 
 
