@@ -18,8 +18,7 @@ Part 4 will encompass all of the core features of the app.
 #Part 5
 
 Part 5 will add the networking, photo functionality, and approver functionality as well as polishing existing features.  
-* UC 1.0.1 Claim Persistence  
-* UC 3.3 Quick add tag (time permitting)  
+* UC 1.0.1 Claim Persistence   
 * UC 3.4 Filter Claims by Tag
 * UC 6.0 Attach photo receipt
 * UC 6.1 View photo receipt
