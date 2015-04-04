@@ -1,4 +1,3 @@
-**Try to estimate the power use of your application using the green advisor tool provided in the labs. Describe the output of the tool 1 reasonable paragraph provided on the wiki.**
-
 **GreenMiner Test Results:** https://pizza.cs.ualberta.ca/gm/graphs.py?batch=TeamTo&device=&test=junit&graph=graph  
-  
+
+We ran the Green Advisor Tool on commits 209c3ad0fd8bcdbb468756b82378fea8051609c9 and ad79dee89d8c7aa126ca9f56f62e6fae64b65f2a and received the most significant differences in syscalls 'getpriority', 'gettimeofday', 'mprotect', 'poll', 'recvfrom', and 'writev'.  The changes include doing less cpu intensive operations (-93%), using less calculations or accesssing system time less (-31%), using fewer memory operations (-94%), performing less I/O communication (-23%), doing fewer network related operations using the web (-81%), and writing less often (-9%).  Most of the changes seem to be a result of refactoring such as adding/deleting threads.
