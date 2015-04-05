@@ -24,6 +24,9 @@ Part 5 will add the networking, photo functionality, and approver functionality 
 * UC 6.2 Delete photo receipt
 * UC 8.0 Return Claim
 * UC 8.1 Approve Claim
+* UC 10.0 Add geolocation to expense
+* UC 10.1 Add geolocation to destination
+* UC 10.2 Set home geolocation
 
 #Future
 Future Release Plan
