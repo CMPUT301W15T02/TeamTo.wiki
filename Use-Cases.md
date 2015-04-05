@@ -253,8 +253,8 @@
 | **Trigger:** | Claimant clicks the photo icon in create/edit expense view |
 | **Preconditions:** | Claim is editable, claimant has a camera or has the picture in local memory |
 | **Postconditions:** | On success, a photo is attached to the associated expense |
-| **Normal Flow:** | 1. Claimant clicks "Attach Receipt" button&nbsp;<br>2. Claimant clicks on "Take photo"&nbsp;<br>3. System launches camera app&nbsp;<br>4. Claimant takes photo&nbsp;<br>5. Claimant accepts the photo&nbsp;<br>6. System attaches photo to expense&nbsp;|
-| **Alternative Flows:** | 3b. The photo has already been taken<br> 1. Claimant clicks "View Receipt"&nbsp; <br>2. System takes user to gallery app&nbsp;<br>3. Claimant can view photo&nbsp;<br>4b. The claimant cancels<br>1. Claimant presses back or cancel&nbsp;<br>2. System does not update button or attach photo&nbsp;|
+| **Normal Flow:** | 1. Claimant clicks "Attach Receipt" button&nbsp;<br>2. System launches camera app&nbsp;<br>3. Claimant takes photo&nbsp;<br>5. Claimant accepts the photo&nbsp;<br>6. System attaches photo to expense&nbsp;|
+| **Alternative Flows:** | 3b. The photo has already been taken<br> 1. Claimant clicks "View Receipt"&nbsp; <br>2. System shows a dialog containing the photo&nbsp;<br>3. Claimant can view photo&nbsp;<br>4b. The claimant cancels<br>1. Claimant presses back or cancel&nbsp;<br>2. System does not update button or attach photo&nbsp;|
 | **Exceptions:** | If photo is too large it's automatically compressed |
 | **Includes:** | N/A |
 | **Notes and Issues:** | &nbsp; |
@@ -284,7 +284,7 @@
 | **Relates to:** |US06.03.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant deletes photo associated with expense |
-| **Trigger:** | Claimant long clicks the photo icon |
+| **Trigger:** | Claimant clicks the photo icon |
 | **Preconditions:** | Claimant has attached a picture to the expense |
 | **Postconditions:** | N/A |
 | **Normal Flow:** | 1. Claimant clicks on "View reciept"&nbsp;<br>2. Dialog pops up&nbsp;<br>3. Claimant selects delete&nbsp;<br>4. System deletes photo&nbsp;|
@@ -342,8 +342,8 @@
 | **Relates to:** |US08.01.01, US08.02.01|
 | **Actors:** | Approver |
 | **Goal:** | Approver views claims needing approval |
-| **Trigger:** | Approver logs in |
-| **Preconditions:** | Approver has some claims to review |
+| **Trigger:** | Approver presses view submitted claims |
+| **Preconditions:** | Approver has network access |
 | **Postconditions:** | On success, approver views claims |
 |**Normal Flow:** |  1. Approver logs in as an approver&nbsp;  <br>2. System system displays claims sorted by start date from oldest to newest&nbsp;|
 
@@ -381,3 +381,37 @@
 | **Preconditions:** | User has been offline |
 | **Postconditions:** | On success, data has been pushed to the cloud |
 |**Normal Flow:** |  1. System gains internet access&nbsp;  <br>2. System saves data to the cloud &nbsp; |
+  
+
+| **Use Case ID:** | UC 10.0 |
+| --- | --- |
+| **Use Case Name:** | Add geolocation to expense |
+| **Relates to:** | US04.09.01, 10.02.01, 10.03.01 |
+| **Actors:** | Claimant |
+| **Goal:** | Geolocation added to expense |
+| **Trigger:** | Claimant clicks add geolocation button |
+| **Preconditions:** | Expense is editable |
+| **Postconditions:** | On success, expense has an attached geolocation |
+|**Normal Flow:** |  1. Claimant clicks add geolocation button in expense view &nbsp;  <br>2. System prompts user with map &nbsp;  <br>3. Claimant long presses on map to select geolocation &nbsp;  <br>4. Claimant presses save &nbsp;  <br>5. System saves geolocation &nbsp;|
+
+| **Use Case ID:** | UC 10.1 |
+| --- | --- |
+| **Use Case Name:** | Add geolocation to destination |
+| **Relates to:** | US01.07.01, 10.02.01, 10.03.01 |
+| **Actors:** | Claimant |
+| **Goal:** | Geolocation added to expense |
+| **Trigger:** | Claimant clicks add geolocation button |
+| **Preconditions:** | Expense is editable |
+| **Postconditions:** | On success, expense has an attached geolocation |
+|**Normal Flow:** |  1. Claimant clicks add geolocation button in expense view &nbsp;  <br>2. System prompts user with map &nbsp;  <br>3. Claimant long presses on map to select geolocation &nbsp;  <br>4. Claimant presses save &nbsp;  <br>5. System saves geolocation &nbsp;|
+
+| **Use Case ID:** | UC 10.2 |
+| --- | --- |
+| **Use Case Name:** | Add home geolocation |
+| **Relates to:** | US10.01.01, 10.02.01, 10.03.01 |
+| **Actors:** | Claimant |
+| **Goal:** | Geolocation added to user |
+| **Trigger:** | Claimant clicks add home geolocation button |
+| **Preconditions:** | Claimant at home screen |
+| **Postconditions:** | On success, user has an attached geolocation |
+|**Normal Flow:** |  1. Claimant clicks add geolocation button in claim list view &nbsp;  <br>2. System prompts user with map &nbsp;  <br>3. Claimant long presses on map to select geolocation &nbsp;  <br>4. Claimant presses save &nbsp;  <br>5. System saves home geolocation &nbsp;|
