@@ -34,6 +34,7 @@ Future Release Plan
 * Monthly/Yearly Email Summaries
 * Configurable approver options
 * Username/Password to ensure security
+* Having a map that shows all claims/expenses, colour coded
 
 
 **Bolded items are already completed, a couple of the listing items have italics where everything is done except for parts that need functionality introduced in Part 5**    
