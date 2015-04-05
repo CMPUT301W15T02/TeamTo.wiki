@@ -5,7 +5,7 @@ Consolidated threading from different activities to all happen in the mainManage
 
 Split the different classes into separate modules to make it easy to find a particular class.
 
-****JDeodorant ****
+### **JDeodorant**
 
 **God Class:**
 Claim:
