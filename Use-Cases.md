@@ -20,8 +20,7 @@
 | **Trigger:** | Claimant clicks save on the new claim screen |
 | **Preconditions:** | Claimant has entered necessary information for their new claim |
 | **Postconditions:** | On success, new claim has been created with all of the inputted information and is listed in the claims list sorted by start date |
-| **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save&nbsp; <br> 5. System sorts claims&nbsp; <br> 6. System takes user to overview screen&nbsp;
-|**Alternative Flows:**| 4a.<br> 1. Claimant presses back after entering any information&nbsp;<br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed&nbsp; |
+| **Normal Flow:** | 1. Claimant makes a change&nbsp; <br> 2. System saves the required information etiehr online or offline&nbsp;
 
 
 | **Use Case ID:** |UC 1.0.2|
