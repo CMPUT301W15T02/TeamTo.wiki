@@ -32,8 +32,7 @@
 | **Trigger:** | Claimant clicks the add tag button on the create claim page |
 | **Preconditions:** | Claimant has entered necessary information for their new claim |
 | **Postconditions:** | On success, new claim has been created with all of the inputted tags and is listed in the claims list sorted by start date |
-| **Normal Flow:** | 1. Claimant clicks "Add claim" button in action bar&nbsp; <br> 2. System prompts claimant to enter the required information including tags&nbsp; <br> 3. System validates that the necessary information has been entered&nbsp; <br> 4. Claimant presses save&nbsp; <br> 5. System sorts claims&nbsp; <br> 6. System takes claimant back to their claim list screen&nbsp;
-|**Alternative Flows:**| 4a.<br> 1. Claimant presses back <br> 2. System saves the claim&nbsp;<br>3. System returns to previous screen with new claim listed with inputted tags&nbsp;  |
+| **Normal Flow:** | 1. System prompts claimant with a list of available tags&nbsp; <br> 2. Claimant selects tags to add or remove&nbsp; <br> 3. System adds the tags to the claim&nbsp;
 
 
 
