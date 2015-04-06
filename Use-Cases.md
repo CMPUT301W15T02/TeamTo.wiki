@@ -64,7 +64,16 @@
 | **Includes:** | N/A |
 | **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a  |
 
-
+| **Use Case ID:** | UC 2.0 |
+| --- | --- |
+| **Use Case Name:** | View claims |
+| **Relates to:** |US02.01.01, US02.02.01, US 02.03.01|
+| **Actors:** | Claimant |
+| **Goal:** | Claimant views claims in a list |
+| **Trigger:** | Claimant logs in |
+| **Preconditions:** | There are some claims |
+| **Postconditions:** | On success, the claim that was long pressed is removed |
+| **Normal Flow:** | 1. Claimant logs in&nbsp; <br>2. System presents list of claims with necessary information, colour coded if a home location and destination were set&nbsp;  | 
 
 | **Use Case ID:** | UC 3.0 |
 | --- | --- |
