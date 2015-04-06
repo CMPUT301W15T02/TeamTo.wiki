@@ -1,6 +1,5 @@
 | **Use Case ID:** | UC 1.0 |
 | --- | --- |
-| **NEED TO EDIT WHEN GEOLOCATION USED AS A PART OF DESTINATION** |
 | **Use Case Name:** | Add claim |
 | **Relates to:** |US01.01.01, US01.02.01, US01.03.01|
 | **Actors:** | Claimant |
