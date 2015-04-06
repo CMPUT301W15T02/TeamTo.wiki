@@ -64,6 +64,18 @@
 | **Includes:** | N/A |
 | **Notes and Issues:** | Not sure about what we want for the back functionality here again specifically 6a  |
 
+| **Use Case ID:** | UC 1.3 |
+| --- | --- |
+| **Use Case Name:** | Add geolocation to destination |
+| **Relates to:** | US01.07.01, 10.02.01, 10.03.01 |
+| **Actors:** | Claimant |
+| **Goal:** | Geolocation added to expense |
+| **Trigger:** | Claimant clicks add geolocation button |
+| **Preconditions:** | Expense is editable |
+| **Postconditions:** | On success, expense has an attached geolocation |
+|**Normal Flow:** |  1. Claimant clicks add geolocation button in expense view &nbsp;  <br>2. System prompts user with map &nbsp;  <br>3. Claimant long presses on map to select geolocation &nbsp;  <br>4. Claimant presses save &nbsp;  <br>5. System saves geolocation &nbsp;|
+
+
 | **Use Case ID:** | UC 2.0 |
 | --- | --- |
 | **Use Case Name:** | View claims |
@@ -140,7 +152,7 @@
 | **Use Case Name:** | View expenses |
 | **Relates to:** |US04.05.01, US05.01.01|
 | **Actors:** | Claimant |
-| **Goal:** | Claimant wants to view list of expense of an existing claim. |
+| **Goal:** | Claimant wants to view list of expenses of an existing claim. |
 | **Trigger:** | Claimant clicks on a claim on the claim view screen |
 | **Preconditions:** | Claimant has created a claim and knows the claim they want to view the corresponding expenses. |
 | **Postconditions:** | On success, a view of expenses will be visible.|
@@ -168,7 +180,7 @@
 
 
 
-| **Use Case ID:** | UC 4.1.1 |
+| **Use Case ID:** | UC 4.2 |
 | --- | --- |
 | **Use Case Name:** | Selecting category and currency of expense |
 | **Relates to:** |US04.01.01, US04.02.01|
@@ -183,24 +195,7 @@
 | **Includes:** | UC 4.1 |  
 
 
-
-| **Use Case ID:** | UC 4.1.2 |
-| --- | --- |
-| **Use Case Name:** | Flag new expense item with incompleteness indicator |
-| **Relates to:** |US04.01.01, US04.02.01|
-| **Actors:** | Claimant |
-| **Goal:** | After Claimant adds new expense, a flag of incompleteness will be viewed|
-| **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen,  Claimant knows the info about the expense that they wish to add. |
-| **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows knows the info about the expense that they wish to add.  |
-| **Postconditions:** | On success, new expense is added to a claim, flag on incompleteness will show up next to the new expense added. |
-| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant fills in check box if expense is complete for self-reference&nbsp;<br>5. Claimant presses save and is taken to an overview of the claim&nbsp;<br>6. New expense added shows "Complete" next to it.  |
-| **Alternative Flow:** | 4a. Claimant does not fill in completeness check box for self-reminder.&nbsp;<br>5. Claimant presses save and is taken to an overview of the claim&nbsp;<br>6. New expense added shows "Incomplete" next to it.  |
-| **Exceptions:** | N/A |
-| **Includes:** | UC 4.1 |
-| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
-
-
-| **Use Case ID:** | UC 4.2 |
+| **Use Case ID:** | UC 4.3 |
 | --- | --- |
 | **Use Case Name:** | Remove expense |
 | **Relates to:** |US04.07.01|
@@ -216,7 +211,7 @@
 | **Notes and Issues:** | &nbsp; |
 
 
-| **Use Case ID:** | UC 4.3 |
+| **Use Case ID:** | UC 4.4 |
 | --- | --- |
 | **Use Case Name:** | Edit expense |
 | **Relates to:** |US04.05.01, US04.06.01,US05.01.01|
@@ -230,6 +225,18 @@
 | **Exceptions:** | If claim is already approved, then existing expenses cannot be edited. |
 | **Includes:** | N/A |
 | **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
+
+
+| **Use Case ID:** | UC 4.5 |
+| --- | --- |
+| **Use Case Name:** | Add geolocation to expense |
+| **Relates to:** | US04.09.01, 10.02.01, 10.03.01 |
+| **Actors:** | Claimant |
+| **Goal:** | Geolocation added to expense |
+| **Trigger:** | Claimant clicks add geolocation button |
+| **Preconditions:** | Expense is editable |
+| **Postconditions:** | On success, expense has an attached geolocation |
+|**Normal Flow:** |  1. Claimant clicks add geolocation button in expense view &nbsp;  <br>2. System prompts user with map &nbsp;  <br>3. Claimant long presses on map to select geolocation &nbsp;  <br>4. Claimant presses save &nbsp;  <br>5. System saves geolocation &nbsp;|
 
 
 | **Use Case ID:** | UC 6.0 |
@@ -295,15 +302,32 @@
 |**Normal Flow:** |  1. Claimant clicks submit claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks user if they are sure &nbsp;  <br>3. Claimant clicks on "yes/submit"&nbsp;  <br>4. System changes status to submitted and locks the claim from edits&nbsp;  <br>5. System sends the claim to an approver to be approved&nbsp;|
 |**Alternative Flows:**  |<br>2a. If the claim is incomplete  <br> 1. System warns user that Claim is incomplete&nbsp;  <br>2. Continue at 3&nbsp;  
 
+
+| **Use Case ID:** | UC 7.1 |
+| --- | --- |
+| **Use Case Name:** | Flag new expense item with incompleteness indicator |
+| **Relates to:** | US07.02.01 |
+| **Actors:** | Claimant |
+| **Goal:** | After Claimant adds new expense, a flag of incompleteness will be viewed|
+| **Trigger:** | Claimant clicks the Add Expense button in the action bar of the claim view screen,  Claimant knows the info about the expense that they wish to add. |
+| **Preconditions:** | Claimant has created a claim and knows the claim they want to add the expense to. Claimant knows knows the info about the expense that they wish to add.  |
+| **Postconditions:** | On success, new expense is added to a claim, flag on incompleteness will show up next to the new expense added. |
+| **Normal Flow:** | 1. Claimant clicks "Add expense" button in action bar&nbsp;<br>2. System prompts claimant to enter required information. &nbsp;<br>3. System validates that the necessary information has been entered&nbsp;<br>4. Claimant fills in check box if expense is complete for self-reference&nbsp;<br>5. Claimant presses save and is taken to an overview of the claim&nbsp;<br>6. New expense added shows "Complete" next to it.  |
+| **Alternative Flow:** | 4a. Claimant does not fill in completeness check box for self-reminder.&nbsp;<br>5. Claimant presses save and is taken to an overview of the claim&nbsp;<br>6. New expense added shows "Incomplete" next to it.  |
+| **Exceptions:** | N/A |
+| **Includes:** | UC 4.1 |
+| **Notes and Issues:** | Depending on the implementation the back functionality may need to be fixed. |
+
+
 | **Use Case ID:** | UC 8.0 |
 | --- | --- |
 | **Use Case Name:** | Return claim |
-| **Relates to:** |US08.07.01, US08.06.01, US08.09.01|
+| **Relates to:** |US07.03.01, US08.07.01, US08.06.01, US08.09.01|
 | **Actors:** | Approver, Claimant |
 | **Goal:** | Approver returns claim to claimant |
 | **Trigger:** | Approver clicks the return button in the action bar |
 | **Preconditions:** | Approver has received a claim from the claimant |
-| **Postconditions:** | On success, the claim is updated to returned. The claim is sent to the claimant so they can make further changers |
+| **Postconditions:** | On success, the claim status is updated to returned. The claim is sent to the claimant so they can make further changes |
 |**Normal Flow:** |  1. Approver clicks return claim button in action bar dropdown&nbsp;  <br>2. System prompts dialog that asks approver to enter a comment &nbsp;  <br>3. Approver types in comment and hits "send"&nbsp;  <br>4. System changes status to returned&nbsp;  <br>5. System sends the claim to the claimant with the approvers name and comments&nbsp;|
 | **Alternative Flows:** | N/A |
 | **Exceptions:** | If user is both the claimant and informant then send a toast that they cannot return their own claims |
@@ -326,7 +350,7 @@
 
 | **Use Case ID:** | UC 8.2 |
 | --- | --- |
-| **Use Case Name:** | View claims |
+| **Use Case Name:** | View submitted claims |
 | **Relates to:** |US08.01.01, US08.02.01|
 | **Actors:** | Approver |
 | **Goal:** | Approver views claims needing approval |
@@ -337,7 +361,7 @@
 
 | **Use Case ID:** | UC 8.3 |
 | --- | --- |
-| **Use Case Name:** | View specific claim |
+| **Use Case Name:** | View submitted claim info |
 | **Relates to:** |US08.03.01,US08.04.01|
 | **Actors:** | Approver |
 | **Goal:** | Approver views claim overview |
@@ -369,31 +393,9 @@
 | **Preconditions:** | User has been offline |
 | **Postconditions:** | On success, data has been pushed to the cloud |
 |**Normal Flow:** |  1. System gains internet access&nbsp;  <br>2. System saves data to the cloud &nbsp; |
-  
+
 
 | **Use Case ID:** | UC 10.0 |
-| --- | --- |
-| **Use Case Name:** | Add geolocation to expense |
-| **Relates to:** | US04.09.01, 10.02.01, 10.03.01 |
-| **Actors:** | Claimant |
-| **Goal:** | Geolocation added to expense |
-| **Trigger:** | Claimant clicks add geolocation button |
-| **Preconditions:** | Expense is editable |
-| **Postconditions:** | On success, expense has an attached geolocation |
-|**Normal Flow:** |  1. Claimant clicks add geolocation button in expense view &nbsp;  <br>2. System prompts user with map &nbsp;  <br>3. Claimant long presses on map to select geolocation &nbsp;  <br>4. Claimant presses save &nbsp;  <br>5. System saves geolocation &nbsp;|
-
-| **Use Case ID:** | UC 10.1 |
-| --- | --- |
-| **Use Case Name:** | Add geolocation to destination |
-| **Relates to:** | US01.07.01, 10.02.01, 10.03.01 |
-| **Actors:** | Claimant |
-| **Goal:** | Geolocation added to expense |
-| **Trigger:** | Claimant clicks add geolocation button |
-| **Preconditions:** | Expense is editable |
-| **Postconditions:** | On success, expense has an attached geolocation |
-|**Normal Flow:** |  1. Claimant clicks add geolocation button in expense view &nbsp;  <br>2. System prompts user with map &nbsp;  <br>3. Claimant long presses on map to select geolocation &nbsp;  <br>4. Claimant presses save &nbsp;  <br>5. System saves geolocation &nbsp;|
-
-| **Use Case ID:** | UC 10.2 |
 | --- | --- |
 | **Use Case Name:** | Add home geolocation |
 | **Relates to:** | US10.01.01, 10.02.01, 10.03.01 |
