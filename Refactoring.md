@@ -1,4 +1,6 @@
-Consolidated threading from different activities to all happen in the mainManager. For threads that would affect the UI, made use of the callback pattern by passing in a reference to the handler for that activity.   [Commit](https://github.com/CMPUT301W15T02/TeamTo/commit/244e1e82f243f758b6fd37d93d2f752537f4545c)  
+Consolidated threading from different activities to all happen in the mainManager. For threads that would affect the UI, made use of the callback pattern by passing in a reference to the handler for that activity.   [Commit](https://github.com/CMPUT301W15T02/TeamTo/commit/244e1e82f243f758b6fd37d93d2f752537f4545c)
+
+Removed code that was eventually found to be unnecessary. [Commit](https://github.com/CMPUT301W15T02/TeamTo/commit/dfa2692b7954239cf5e1e8cd4a8a763d67cb7f42)
 
 
 Split the different classes into separate modules to make it easy to find a particular class.
