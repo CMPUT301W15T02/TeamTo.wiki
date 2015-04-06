@@ -7,7 +7,7 @@ Split the different classes into separate modules to make it easy to find a part
 
 ### **JDeodorant**
 
-**God Class:**
+**God Class:**  
 Claim:
 Suggestions were to pull out things such as comments, listeners, status, claim name. This seemed unreasonable as these are attributes of the claim. Pulling out status could be a reasonable change (making different types for each status) however there was overlapping responsibilities between these so we decided not to do anything.
 
