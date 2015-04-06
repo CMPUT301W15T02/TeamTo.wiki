@@ -118,23 +118,6 @@
 
 
 
-| **Use Case ID:** | UC 3.3 |
-| --- | --- |
-| **WE DON'T HAVE THIS FUNCTIONALITY...** |
-| **Use Case Name:** | Quick add tag |
-| **Relates to:** |US03.02.01|
-| **Actors:** | Claimant |
-| **Goal:** | Claimant creates a new tag |
-| **Trigger:** | Claimant clicks on the tags in the edit/create claim view |
-| **Preconditions:** | Claimant knows the tag(s) they wish to add |
-| **Postconditions:** | On success, a new tag is created that the claimant can use |
-| **Normal Flow:** | 1. Claimant clicks on the edit text box at bottom of dialog&nbsp;<br>2. Claimant types in new tag&nbsp;<br>3. Claimant presses "Add" button&nbsp;<br>4. System adds the tag to the available list&nbsp;<br>5. Claimant selects tag&nbsp;<br>6. Claimant hits back&nbsp;<br>7. System adds tag to claim&nbsp;|
-| **Alternative Flows:** | 2a.<br>1. Claimant presses back before entering anything &nbsp;&nbsp;<br>2. System simply returns to previous screen&nbsp;|
-| **Exceptions:** | N/A |
-| **Includes:** | UC 1.1 |
-| **Notes and Issues:** | &nbsp; |  
-
-
 | **Use Case ID:** | UC 3.4 |
 | --- | --- |
 | **Use Case Name:** | Filter claims by tags |
