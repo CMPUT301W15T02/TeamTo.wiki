@@ -18,7 +18,7 @@ Wanted both tags and type moved out of the class, this seemed unreasonable as us
 Many of the suggestions were to break down any methods involving dialogs; however, this left the method with only a line or two of code which was calling the extracted method. This seemed to make for spaghetti code so we decided not to implement in these cases.
 
 ClaimantClaimListAdapter:
-Suggested we pull out the currency formatting method. This seemed reasonable as the adapter did have a fairly long method and this had a clear role so we went through with the changes.
+Suggested we pull out the currency formatting method. This seemed reasonable as the adapter did have a fairly long method and this had a clear role so we went through with the changes. [Commit](https://github.com/CMPUT301W15T02/TeamTo/commit/8a55b9dc635bcbb8751036f2b6ce386fb9a7dc86)
 
 **Type Checking:**
 Suggested we split up onOptionsItemSelected which didn't seem to make any sense so we did not do the suggestions.
