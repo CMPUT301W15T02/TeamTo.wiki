@@ -51,13 +51,12 @@
 
 | **Use Case ID:** | UC 1.2 |
 | --- | --- |
-| ** MIGHT NEED TO INCORPORATE GEOLOCATION CHANGE OF DESTINATION AS AN ALTERNATIVE FLOW OR ANOTHER U.C. ** |
 | **Use Case Name:** | Edit claim |
 | **Relates to:** |US01.04.01, US02.02.01, US03.01.01, US07.03.01,US07.04.01,US07.05.01|
 | **Actors:** | Claimant |
 | **Goal:** | Claimant edits an existing claim |
 | **Trigger:** | Claimant long clicks a claim in the list |
-| **Preconditions:** | Claimant knows the claim they want to edit and the fields they will change |
+| **Preconditions:** | Claimant knows the claim they want to edit and the fields they will change, Claim is editable |
 | **Postconditions:** | On success, existing claim is edited to reflect the new information that the user has entered |
 | **Normal Flow:** | 1. Claimant long clicks a claim in the list&nbsp;<br>2. System prompts claimant to edit or delete&nbsp;<br>3. Claimant selects edit&nbsp;<br>4. System shows edit screen&nbsp;<br>5. Claimant edits the fields that need updating&nbsp;<br>6. Claimant hits save in the action bar&nbsp;<br>7. System sorts claims by start date&nbsp;<br>7. System shows overview screen of the claim&nbsp;|
 | **Alternative Flows:** | 2a.<br>1. Claimant hits cancel&nbsp;<br>2. System does not do anything&nbsp;<br>5a<br>In step 5 of the normal flow when claimant hits back before changing anything<br>1. System does not save changes&nbsp;<br>2. System returns to previous screen with claim unchanged&nbsp;<br>6a. In step 6 of the normal flow when claimant hits back after changing information<br>1. System saves changes&nbsp;<br>2. System returns to previous screen with updated&nbsp;|
