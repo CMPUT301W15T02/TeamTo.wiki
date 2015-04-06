@@ -5,6 +5,7 @@ Part 4 will encompass all of the core features of the app.
 * UC 1.0.2 Add tags to claim
 * UC 1.1 Edit Claim
 * UC 1.2 Remove Claim
+* UC 2.0 View claims
 * UC 3.0 Rename Tags
 * UC 3.1 Remove Tags
 * UC 3.2 Create Tags
