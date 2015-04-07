@@ -1,3 +1,5 @@
+The tests should all work without this but if you want to run the app there are a few hoops to jump through.
+
 The included google-play-services_lib needs to be imported into the actual workspace for maps integration.
 Once imported, right click the google-play-services_lib package and select properties.
 Select Android and make sure "is Library" is checked.
