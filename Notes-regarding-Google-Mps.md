@@ -1,0 +1,3 @@
+Note that all map/GPS features require a device with Google Play Services installed. The build will succeed, but geolocations and maps will not be functional. They will also not work unless you have added your own API key to the android:name="com.google.android.geo.API_KEY" metadata tag in AndroidManifest.xml (see the official guide: https://developers.google.com/maps/documentation/android/start#obtain_a_google_maps_api_key).
+
+If you can't get it working feel free to contact Kyle.
