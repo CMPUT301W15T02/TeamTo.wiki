@@ -14,3 +14,4 @@ Used for elastic search:   https://github.com/joshua2ua/AndroidElasticSearch
 
 Used for adding photos: https://github.com/joshua2ua/BogoPicLab
 
+Icon: <a href="http://icons8.com/web-app/5561/Globe">Free Globe icon source</a>
