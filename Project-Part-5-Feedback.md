@@ -3,7 +3,7 @@
   * requirements all implemented
   * consistent
 
-# Tangible Demo -- Good (3/3)
+# Tangible Demo -- Excellent (3/3)
   * seemed practised
   * nice use of a story to engage
 
